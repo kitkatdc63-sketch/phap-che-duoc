@@ -4,14 +4,14 @@
       "id": 1,
       "short": "Chương 1: Luật Dược",
       "name": "Chương 1: Luật Dược",
-      "count": 61,
-      "examQuota": 9
+      "count": 91,
+      "examQuota": 12
     },
     {
       "id": 3,
       "short": "Chương 3: ĐK lưu hành",
       "name": "Chương 3: Quy định đăng ký lưu hành thuốc",
-      "count": 50,
+      "count": 52,
       "examQuota": 7
     },
     {
@@ -19,42 +19,42 @@
       "short": "Chương 4: Ghi nhãn",
       "name": "Chương 4: Quy định ghi nhãn thuốc, nguyên liệu làm thuốc và tờ HDSD",
       "count": 32,
-      "examQuota": 5
+      "examQuota": 4
     },
     {
       "id": 5,
       "short": "Chương 5: Thuốc thiết yếu",
       "name": "Chương 5: Quy định ban hành Danh mục thuốc thiết yếu",
-      "count": 17,
+      "count": 20,
       "examQuota": 3
     },
     {
       "id": 6,
       "short": "Chương 6: Kê đơn ngoại trú",
       "name": "Chương 6: Quy định về đơn thuốc và kê đơn thuốc ngoại trú",
-      "count": 31,
-      "examQuota": 4
+      "count": 37,
+      "examQuota": 5
     },
     {
       "id": 7,
       "short": "Chương 7: Không kê đơn",
       "name": "Chương 7: Quy định Danh mục thuốc không kê đơn",
-      "count": 17,
+      "count": 19,
       "examQuota": 2
     },
     {
       "id": 8,
       "short": "Chương 8: Thuốc độc",
       "name": "Chương 8: Quy định Danh mục thuốc độc, nguyên liệu độc làm thuốc",
-      "count": 13,
+      "count": 15,
       "examQuota": 2
     },
     {
       "id": 9,
       "short": "Chương 9: Kiểm soát ĐB",
       "name": "Chương 9: Thuốc và nguyên liệu làm thuốc phải kiểm soát đặc biệt",
-      "count": 39,
-      "examQuota": 6
+      "count": 41,
+      "examQuota": 5
     },
     {
       "id": 10,
@@ -68,7 +68,7 @@
       "short": "Chương 11: Chất lượng thuốc",
       "name": "Chương 11: Quy định về chất lượng thuốc, nguyên liệu làm thuốc",
       "count": 31,
-      "examQuota": 5
+      "examQuota": 3
     },
     {
       "id": 12,
@@ -7488,6 +7488,805 @@
           "isCorrect": true
         }
       ]
+    },
+    {
+      "id": 346,
+      "type": "mcq",
+      "chapter": 1,
+      "chapterName": "Chương 1: Luật Dược",
+      "category": "Mức độ Trung bình",
+      "difficulty": "Trung bình",
+      "sourcePage": 8,
+      "prompt": "Chương nào trong Luật Dược 2016 nói về những điều kiện để khi đọc Luật diễn giải cho dễ hiểu để vận dụng vào thực tiễn?",
+      "options": [
+        "Chương I",
+        "Chương II",
+        "Chương III",
+        "Chương IV"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 347,
+      "type": "mcq",
+      "chapter": 1,
+      "chapterName": "Chương 1: Luật Dược",
+      "category": "Mức độ Trung bình",
+      "difficulty": "Trung bình",
+      "sourcePage": 8,
+      "prompt": "Chương nào trong Luật Dược 2016 nói về những điều kiện để khi đọc Luật diễn giải cho dễ hiểu để vận dụng vào thực tiễn?",
+      "options": [
+        "Chương I",
+        "Chương II",
+        "Chương III",
+        "Chương IV"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 348,
+      "type": "mcq",
+      "chapter": 1,
+      "chapterName": "Chương 1: Luật Dược",
+      "category": "Mức độ Trung bình",
+      "difficulty": "Trung bình",
+      "sourcePage": 8,
+      "prompt": "Mục tiêu lớn nhất mang tính bao quát thể hiện tại Chương nào trong Luật Dược 2016?",
+      "options": [
+        "Chương I",
+        "Chương II",
+        "Chương V",
+        "Chương XIII"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 349,
+      "type": "mcq",
+      "chapter": 1,
+      "chapterName": "Chương 1: Luật Dược",
+      "category": "Mức độ Trung bình",
+      "difficulty": "Trung bình",
+      "sourcePage": 8,
+      "prompt": "Chương nào trong Luật Dược 2016 đưa ra những nguyên tắc lựa chọn những người có đủ điều kiện tham gia thị trường Dược phẩm?",
+      "options": [
+        "Chương III",
+        "Chương IV",
+        "Chương V",
+        "Chương II"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 350,
+      "type": "mcq",
+      "chapter": 1,
+      "chapterName": "Chương 1: Luật Dược",
+      "category": "Mức độ Trung bình",
+      "difficulty": "Trung bình",
+      "sourcePage": 9,
+      "prompt": "Chương nào trong Luật Dược 2016 đưa ra những nguyên tắc cho phép tổ chức tham gia thị trường Dược phẩm?",
+      "options": [
+        "Chương II",
+        "Chương III",
+        "Chương IV",
+        "Chương V"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 351,
+      "type": "mcq",
+      "chapter": 1,
+      "chapterName": "Chương 1: Luật Dược",
+      "category": "Mức độ Trung bình",
+      "difficulty": "Trung bình",
+      "sourcePage": 9,
+      "prompt": "Chương nào trong Luật Dược 2016 đưa ra những nguyên tắc cho phép tổ chức tham gia thị trường Dược phẩm?",
+      "options": [
+        "Chương II",
+        "Chương III",
+        "Chương IV",
+        "Chương V"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 352,
+      "type": "mcq",
+      "chapter": 1,
+      "chapterName": "Chương 1: Luật Dược",
+      "category": "Mức độ Trung bình",
+      "difficulty": "Trung bình",
+      "sourcePage": 9,
+      "prompt": "Bản chất của chương III trong Luật Dược 2016 là gì?",
+      "options": [
+        "Toàn bộ hồ sơ, điều kiện, thủ tục của cá nhân muốn và được phép tham gia thị trường Dược phẩm",
+        "Toàn bộ hồ sơ, điều kiện, thủ tục của tổ chức muốn và được phép tham gia thị trường Dược phẩm",
+        "Quá trình thành phẩm và nguyên liệu làm thuốc lưu hành trong thị trường dược phẩm",
+        "Chính sách của Nhà nước về dược và định hướng phát triển công nghiệp dược Việt Nam"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 353,
+      "type": "mcq",
+      "chapter": 1,
+      "chapterName": "Chương 1: Luật Dược",
+      "category": "Mức độ Trung bình",
+      "difficulty": "Trung bình",
+      "sourcePage": 9,
+      "prompt": "Bản chất của chương IV trong Luật Dược 2016 là gì?",
+      "options": [
+        "Toàn bộ hồ sơ, điều kiện, thủ tục của tổ chức muốn và được phép tham gia thị trường Dược phẩm",
+        "Toàn bộ hồ sơ, điều kiện, thủ tục của cá nhân muốn và được phép tham gia thị trường Dược phẩm",
+        "Quá trình thành phẩm và nguyên liệu làm thuốc lưu hành trong thị trường dược phẩm",
+        "Quy định về kê đơn, sử dụng thuốc hợp lý và hoạt động dược lâm sàng tại cơ sở khám chữa bệnh"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 354,
+      "type": "mcq",
+      "chapter": 1,
+      "chapterName": "Chương 1: Luật Dược",
+      "category": "Mức độ Trung bình",
+      "difficulty": "Trung bình",
+      "sourcePage": 9,
+      "prompt": "Bản chất của chương V trong Luật Dược 2016 là gì?",
+      "options": [
+        "Quá trình thành phẩm và nguyên liệu làm thuốc lưu hành trong thị trường dược phẩm",
+        "Toàn bộ hồ sơ, điều kiện, thủ tục của cá nhân muốn và được phép tham gia thị trường Dược phẩm",
+        "Toàn bộ hồ sơ, điều kiện, thủ tục của tổ chức muốn và được phép tham gia thị trường Dược phẩm",
+        "Quy định về quản lý chất lượng, tiêu chuẩn kỹ thuật và kiểm nghiệm thuốc, nguyên liệu làm thuốc"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 355,
+      "type": "mcq",
+      "chapter": 1,
+      "chapterName": "Chương 1: Luật Dược",
+      "category": "Mức độ Trung bình",
+      "difficulty": "Trung bình",
+      "sourcePage": 9,
+      "prompt": "Vai trò của Thầy thuốc (bác sĩ) thể hiện lớn nhất trong chương nào của Luật Dược 2016 là gì?",
+      "options": [
+        "Chương VII",
+        "Chương III",
+        "Chương VIII",
+        "Chương IX"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 356,
+      "type": "mcq",
+      "chapter": 1,
+      "chapterName": "Chương 1: Luật Dược",
+      "category": "Mức độ Trung bình",
+      "difficulty": "Trung bình",
+      "sourcePage": 9,
+      "prompt": "Trong Luật dược 2016, “Nghiên cứu sản xuất nguyên liệu làm thuốc từ nguồn dược liệu sẵn có tại Việt Nam để phục vụ công nghiệp bào chế, sản xuất thuốc dược liệu, thuốc cổ truyền” là một trong bốn lĩnh vực như thế nào trong chiến lược phát triển công nghiệp dược?",
+      "options": [
+        "Ưu tiên",
+        "Khuyến khích",
+        "Hạn chế",
+        "Bắt buộc"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 357,
+      "type": "mcq",
+      "chapter": 1,
+      "chapterName": "Chương 1: Luật Dược",
+      "category": "Mức độ Trung bình",
+      "difficulty": "Trung bình",
+      "sourcePage": 9,
+      "prompt": "Tại chương III của Nghị định 131/2020/NĐ – CP của Chính phủ quy định về Tổ chức, hoạt động dược lâm sàng của cơ sở khám bệnh, chữa bệnh nêu hoạt động dược lâm sàng tại mấy khu vực trong lĩnh vực dược?",
+      "options": [
+        "4",
+        "2",
+        "3",
+        "5"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 358,
+      "type": "mcq",
+      "chapter": 1,
+      "chapterName": "Chương 1: Luật Dược",
+      "category": "Mức độ Khó",
+      "difficulty": "Khó",
+      "sourcePage": 12,
+      "prompt": "Vai trò của dược sĩ tư vấn sử dụng thuốc tại bệnh viện thể hiện lớn nhất trong chương nào của Luật Dược 2016 là gì?",
+      "options": [
+        "Chương IX",
+        "Chương VII",
+        "Chương X",
+        "Chương VIII"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 359,
+      "type": "mcq",
+      "chapter": 1,
+      "chapterName": "Chương 1: Luật Dược",
+      "category": "Mức độ Khó",
+      "difficulty": "Khó",
+      "sourcePage": 12,
+      "prompt": "Vai trò của công tác dược chính tại khoa dược bệnh viện thể hiện lớn nhất trong chương nào của Luật Dược 2016 là gì?",
+      "options": [
+        "Chương X",
+        "Chương VIII",
+        "Chương IX",
+        "Chương XI"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 360,
+      "type": "mcq",
+      "chapter": 1,
+      "chapterName": "Chương 1: Luật Dược",
+      "category": "Mức độ Khó",
+      "difficulty": "Khó",
+      "sourcePage": 12,
+      "prompt": "Dược điển và những công việc liên quan tới sử dụng dược điển, chất chuẩn được biểu thị quy định trong chương nào của Luật Dược 2016",
+      "options": [
+        "Chương XII",
+        "Chương X",
+        "Chương XI",
+        "Chương XIII"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 361,
+      "type": "mcq",
+      "chapter": 1,
+      "chapterName": "Chương 1: Luật Dược",
+      "category": "Mức độ Khó",
+      "difficulty": "Khó",
+      "sourcePage": 12,
+      "prompt": "Đấu thầu thuốc có liên quan trực tiếp tới chương nào của Luật Dược 2016?",
+      "options": [
+        "Chương XIII",
+        "Chương V",
+        "Chương XI",
+        "Chương XII"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 362,
+      "type": "mcq",
+      "chapter": 1,
+      "chapterName": "Chương 1: Luật Dược",
+      "category": "Mức độ Khó",
+      "difficulty": "Khó",
+      "sourcePage": 13,
+      "prompt": "Chương nào trong Luật Dược 2016 liên quan tới triển khai đưa Luật dược đi vào cuộc sống?",
+      "options": [
+        "Chương XIII",
+        "Chương XI",
+        "Chương XII",
+        "Chương XIV"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 363,
+      "type": "mcq",
+      "chapter": 1,
+      "chapterName": "Chương 1: Luật Dược",
+      "category": "Mức độ Khó",
+      "difficulty": "Khó",
+      "sourcePage": 13,
+      "prompt": "Nghị định và Thông tư nào là sự tiếp theo của Luật Dược 2016 để triển khai đưa Luật dược đi vào cuộc sống?",
+      "options": [
+        "Nghị định 54/2017/NĐ-CP và Thông tư 20/2018/TT-BYT",
+        "Nghị định 155/2018/NĐ-CP và Thông tư 32/2018/TT-BYT",
+        "Nghị định 54/2017/NĐ-CP và Thông tư 02/2018/TT-BYT",
+        "Nghị định 131/2020/NĐ-CP và Thông tư 52/2017/TT-BYT"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 364,
+      "type": "mcq",
+      "chapter": 1,
+      "chapterName": "Chương 1: Luật Dược",
+      "category": "Mức độ Khó",
+      "difficulty": "Khó",
+      "sourcePage": 13,
+      "prompt": "Theo quy định tại Nghị định 54/2017/NĐ-CP, thặng số của thuốc Albendazol với biệt dược Zentel, vỉ 1 viên/hộp có giá bán lẻ là 13.000 VNĐ là bao nhiêu khi bán tại nhà thuốc bệnh viện?",
+      "options": [
+        "7%",
+        "5%",
+        "10%",
+        "15%"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 365,
+      "type": "mcq",
+      "chapter": 1,
+      "chapterName": "Chương 1: Luật Dược",
+      "category": "Mức độ Khó",
+      "difficulty": "Khó",
+      "sourcePage": 13,
+      "prompt": "Theo quy định tại Nghị định 54/2017/NĐ-CP, giá bán lẻ của một hộp zinat 500 mg gồm 10 viên là 214.000 VNĐ tại một nhà thuốc bệnh viện. Vậy giá nhập thấp nhất của hộp thuốc này là bao nhiêu VNĐ?",
+      "options": [
+        "200.000 VNĐ",
+        "194.545 VNĐ",
+        "203.810 VNĐ",
+        "186.087 VNĐ"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 366,
+      "type": "mcq",
+      "chapter": 1,
+      "chapterName": "Chương 1: Luật Dược",
+      "category": "Mức độ Khó",
+      "difficulty": "Khó",
+      "sourcePage": 13,
+      "prompt": "Vì sao trong chương II của Luật dược 2016 đã đề ra nội dung “Phát triển nguồn dược liệu, vùng nuôi trồng dược liệu; bảo tồn nguồn gen và phát triển những loài, chủng loại dược liệu quý, hiếm, đặc hữu”?",
+      "options": [
+        "Xác định đây thuộc 1 trong 4 lĩnh vực ưu tiên trong phát triển công nghiệp dược Việt Nam",
+        "Xác định đây là điều kiện bắt buộc để cấp chứng chỉ hành nghề dược tại Việt Nam",
+        "Xác định đây là quy định xử phạt vi phạm hành chính đối với cơ sở trồng dược liệu",
+        "Xác định đây là nội dung quản lý giá thuốc kê khai và đấu thầu thuốc tại bệnh viện"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 367,
+      "type": "mcq",
+      "chapter": 1,
+      "chapterName": "Chương 1: Luật Dược",
+      "category": "Mức độ Khó",
+      "difficulty": "Khó",
+      "sourcePage": 13,
+      "prompt": "Vì sao trong chương II của Luật dược 2016, có ghi “Các hình thức ưu đãi đầu tư và hỗ trợ đầu tư cho lĩnh vực ưu tiên phát triển công nghiệp dược được thực hiện theo quy định của pháp luật về đầu tư”?",
+      "options": [
+        "Xác định đây thuộc 1 trong 4 lĩnh vực ưu tiên trong phát triển công nghiệp dược Việt Nam",
+        "Xác định đây là tiêu chí phân loại thuốc kê đơn và thuốc không kê đơn trên thị trường",
+        "Xác định đây là thủ tục cấp giấy đăng ký lưu hành thuốc hóa dược và sinh phẩm",
+        "Xác định đây là quy định về dự trữ quốc gia đối với thuốc phòng chống dịch bệnh"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 368,
+      "type": "mcq",
+      "chapter": 1,
+      "chapterName": "Chương 1: Luật Dược",
+      "category": "Mức độ Khó",
+      "difficulty": "Khó",
+      "sourcePage": 13,
+      "prompt": "Nội dung nào dưới đây phù hợp với điều 7 trong Luật Dược 2016 mà một bệnh viện đã vận dụng",
+      "options": [
+        "Triển khai quản lý sử dụng kháng sinh",
+        "Tự ban hành danh mục thuốc thiết yếu riêng cho địa phương",
+        "Bán thuốc kê đơn cho người dân không cần đơn của bác sĩ",
+        "Tự ý thay thế thuốc trong đơn bằng thuốc không rõ nguồn gốc"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 369,
+      "type": "mcq",
+      "chapter": 1,
+      "chapterName": "Chương 1: Luật Dược",
+      "category": "Mức độ Khó",
+      "difficulty": "Khó",
+      "sourcePage": 13,
+      "prompt": "Khái niệm nào sau đây là duy nhất đúng?",
+      "options": [
+        "Giá bán lẻ thuốc là giá bán trực tiếp cho người mua thuốc tại các cơ sở bán lẻ thuốc",
+        "Giá bán lẻ thuốc là giá bán buôn tối đa do cơ sở nhập khẩu kê khai với Bộ Y tế",
+        "Giá bán lẻ thuốc là toàn bộ chi phí sản xuất thuốc cộng với chi phí quản lý doanh nghiệp",
+        "Giá bán lẻ thuốc là giá trúng thầu cung ứng thuốc vào các cơ sở khám chữa bệnh công lập"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 370,
+      "type": "mcq",
+      "chapter": 1,
+      "chapterName": "Chương 1: Luật Dược",
+      "category": "Mức độ Khó",
+      "difficulty": "Khó",
+      "sourcePage": 13,
+      "prompt": "Tại chương IV của Nghị định 131/2020/NĐ – CP của Chính phủ quy định về Tổ chức, hoạt động dược lâm sàng của cơ sở khám bệnh, chữa bệnh thì những điều nào cùng nói về quản trị cấp trung gian trong hoạt động dược lâm sàng?",
+      "options": [
+        "Điều 11 và điều 12",
+        "Điều 9 và điều 10",
+        "Điều 13 và điều 14",
+        "Điều 14 và điều 15"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 371,
+      "type": "mcq",
+      "chapter": 1,
+      "chapterName": "Chương 1: Luật Dược",
+      "category": "Mức độ Khó",
+      "difficulty": "Khó",
+      "sourcePage": 14,
+      "prompt": "Điều nào trong Nghị định 131/2020/NĐ – CP của Chính phủ quy định về Tổ chức, hoạt động dược lâm sàng của cơ sở khám bệnh, chữa bệnh ghi rõ việc triển khai của các nguồn nhân lực có trách nhiệm trực tiếp đến hoạt động dược lâm sàng?",
+      "options": [
+        "Điều 15",
+        "Điều 10",
+        "Điều 11",
+        "Điều 12"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 372,
+      "type": "mcq",
+      "chapter": 1,
+      "chapterName": "Chương 1: Luật Dược",
+      "category": "Mức độ Khó",
+      "difficulty": "Khó",
+      "sourcePage": 14,
+      "prompt": "Quản trị cấp cao có trách nhiệm quản trị các hoạt động dược lâm sàng theo Nghị định 131/2020/NĐ – CP của Chính phủ quy định về Tổ chức, hoạt động dược lâm sàng của cơ sở khám bệnh, chữa bệnh được thể hiện tại điều nào?",
+      "options": [
+        "Điều 10",
+        "Điều 4",
+        "Điều 12",
+        "Điều 15"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 373,
+      "type": "mcq",
+      "chapter": 1,
+      "chapterName": "Chương 1: Luật Dược",
+      "category": "Mức độ Khó",
+      "difficulty": "Khó",
+      "sourcePage": 14,
+      "prompt": "Chương 3 của Luật Dược năm 2016 đã được vận dụng vào Điều nào trong Nghị định 131/2020/NĐ – CP của Chính phủ quy định về Tổ chức, hoạt động dược lâm sàng của cơ sở khám bệnh, chữa bệnh?",
+      "options": [
+        "Điều 4",
+        "Điều 10",
+        "Điều 12",
+        "Điều 15"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 374,
+      "type": "mcq",
+      "chapter": 1,
+      "chapterName": "Chương 1: Luật Dược",
+      "category": "Mức độ Khó",
+      "difficulty": "Khó",
+      "sourcePage": 14,
+      "prompt": "Một người muốn kinh doanh thuốc chữa bệnh dưới danh nghĩa một doanh nghiệp nhưng chưa biết làm thế nào. Anh chị hãy chỉ ra 3 chương thiết thực nhất của Luật dược 2016 liên quan tới ý tưởng muốn kinh doanh của người đó?",
+      "options": [
+        "Chương III, Chương IV, Chương V",
+        "Chương I, Chương II, Chương III",
+        "Chương VI, Chương VII, Chương VIII",
+        "Chương IX, Chương X, Chương XI"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 375,
+      "type": "mcq",
+      "chapter": 1,
+      "chapterName": "Chương 1: Luật Dược",
+      "category": "Mức độ Khó",
+      "difficulty": "Khó",
+      "sourcePage": 14,
+      "prompt": "Hoạt động thanh tra dược được tiến hành rà soát các hoạt động của tổ chức, cá nhân quy định trong một số nội dung tại Luật dược, nghị định, thông tư liên quan tới hoạt động dược nhằm giúp các cá nhân và tổ chức không vi phạm các nội dung nào sau đây:",
+      "options": [
+        "Điều cấm không được làm, làm trái quy định, tự ý làm những điều pháp luật chưa quy định",
+        "Chỉ kiểm tra việc kê khai giá bán lẻ thuốc tại các nhà thuốc bệnh viện công lập",
+        "Chỉ rà soát bằng cấp chuyên môn của người phụ trách bán lẻ tại quầy thuốc",
+        "Chỉ hướng dẫn doanh nghiệp lập hồ sơ đăng ký gia hạn số đăng ký lưu hành thuốc"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 376,
+      "type": "mcq",
+      "chapter": 3,
+      "chapterName": "Chương 3: Quy định đăng ký lưu hành thuốc",
+      "category": "Mức độ Khó",
+      "difficulty": "Khó",
+      "sourcePage": 25,
+      "prompt": "Công ty A sản xuất bột Azytromycin cung cấp cho nhà máy B để sản xuất viên nang Azytromycin 500 mg. Công ty A được xếp vào loại doanh nghiệp nào?",
+      "options": [
+        "Cơ sở sản xuất nguyên liệu làm thuốc",
+        "Cơ sở sản xuất thuốc thành phẩm",
+        "Cơ sở bán buôn thuốc thành phẩm",
+        "Cơ sở kinh doanh dịch vụ bảo quản thuốc"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 377,
+      "type": "mcq",
+      "chapter": 3,
+      "chapterName": "Chương 3: Quy định đăng ký lưu hành thuốc",
+      "category": "Mức độ Khó",
+      "difficulty": "Khó",
+      "sourcePage": 25,
+      "prompt": "Công ty Dược A sản xuất cho công ty dược B viên nang có thành phần hoạt chất là X. Công ty A phải làm những công việc gì trong sản xuất sản phẩm trên?",
+      "options": [
+        "Ký hợp đồng sản xuất thuốc X với công ty B, nhận mọi thông tin pháp lý về công ty A, nhận Hồ sơ đăng ký thuốc đã được phê duyệt X của công ty A, báo cáo Cục Quản lý dược, rồi sản xuất, lưu trữ, đảm bảo chất lượng thuốc X theo đúng quy định",
+        "Chỉ cần nhận nguyên liệu từ công ty B và tiến hành dập viên, đóng gói mà không cần ký hợp đồng hay báo cáo Cục Quản lý Dược",
+        "Tự ý thay đổi công thức bào chế và quy cách đóng gói thuốc X mà không cần theo hồ sơ đăng ký đã được phê duyệt",
+        "Chỉ chịu trách nhiệm giao bán sản phẩm trực tiếp ra thị trường bán lẻ thay cho công ty B và không phải lưu mẫu hay kiểm nghiệm"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 378,
+      "type": "mcq",
+      "chapter": 5,
+      "chapterName": "Chương 5: Quy định ban hành Danh mục thuốc thiết yếu",
+      "category": "Mức độ Khó",
+      "difficulty": "Khó",
+      "sourcePage": 36,
+      "prompt": "Tại một bệnh viện có sử dụng các danh mục thuốc sau: Danh mục thuốc trúng thầu, danh mục thuốc kê đơn, danh mục thuốc không kê đơn, danh mục thuốc gây nghiện, danh mục thuốc hướng thần, danh mục thuốc độc. Sau khi sử dụng các thuốc từ các danh mục trên ta liệt kê được một danh mục thuốc có tên gọi là",
+      "options": [
+        "Danh mục thuốc sử dụng",
+        "Danh mục thuốc thiết yếu",
+        "Danh mục thuốc Bệnh viện",
+        "Danh mục thuốc tối cần"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 379,
+      "type": "mcq",
+      "chapter": 5,
+      "chapterName": "Chương 5: Quy định ban hành Danh mục thuốc thiết yếu",
+      "category": "Mức độ Khó",
+      "difficulty": "Khó",
+      "sourcePage": 37,
+      "prompt": "Một người báo cáo tình trạng tồn trữ thuốc tại bệnh viện đã đưa ra danh mục thuốc nào sau đây là đúng",
+      "options": [
+        "Danh mục thuốc đảm bảo đáp ứng trong một thời gian nhất định theo quy định",
+        "Danh mục các thuốc đã hết hạn sử dụng chờ tiêu hủy tại kho bệnh viện",
+        "Danh mục thuốc chỉ dùng để tham gia triển lãm, hội chợ và làm mẫu đăng ký",
+        "Danh mục thực phẩm bảo vệ sức khỏe và mỹ phẩm bán ngoài nhà thuốc"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 380,
+      "type": "mcq",
+      "chapter": 5,
+      "chapterName": "Chương 5: Quy định ban hành Danh mục thuốc thiết yếu",
+      "category": "Mức độ Khó",
+      "difficulty": "Khó",
+      "sourcePage": 37,
+      "prompt": "Một người được giao nhiệm vụ xây dựng kho thuốc để tồn trữ thuốc, người đó đã xây dựng các yếu tố nào sau là đúng",
+      "options": [
+        "Diện tích kho, không gian kho, địa điểm kho, phòng chống thảm họa, cách đặt giá kệ, cách sắp xếp thuốc, các yếu tố đảm bảo môi trường kho, nhân lực, vận chuyển thuốc.",
+        "Chỉ cần chọn địa điểm kho gần khu dân cư đông đúc mà không cần tính diện tích, giá kệ hay kiểm soát nhiệt độ, độ ẩm",
+        "Chỉ cần trang bị giá kệ và tuyển nhân lực giao hàng, không cần các biện pháp phòng chống thảm họa và bảo đảm môi trường kho",
+        "Chỉ tập trung thiết kế khu vực trưng bày bán lẻ bên ngoài và không cần quy trình sắp xếp hay vận chuyển thuốc"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 381,
+      "type": "mcq",
+      "chapter": 6,
+      "chapterName": "Chương 6: Quy định về đơn thuốc và kê đơn thuốc ngoại trú",
+      "category": "Mức độ Khó",
+      "difficulty": "Khó",
+      "sourcePage": 43,
+      "prompt": "Có mấy thuốc trong 5 thuốc sau đây phải thực hiện tuân thủ theo thông tư 52/2017/TT-BYT của Bộ Y tế: Ampicilin 500 mg, Diclofenac 25 mg, Acetaminophen 500 mg, efferalgan – codein (30mg), furocemide 40 mg.",
+      "options": [
+        "3",
+        "2",
+        "4",
+        "5"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 382,
+      "type": "mcq",
+      "chapter": 6,
+      "chapterName": "Chương 6: Quy định về đơn thuốc và kê đơn thuốc ngoại trú",
+      "category": "Mức độ Khó",
+      "difficulty": "Khó",
+      "sourcePage": 44,
+      "prompt": "Có mấy thuốc trong 5 thuốc sau đây phải thực hiện tuân thủ theo thông tư 07/2017/TT-BYT của Bộ Y tế: Azytromycine 500 mg, Metronidazol 250 mg, Acetaminophen 500 mg, efferalgan – codein (30mg), Nifedipine 20 mg.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 383,
+      "type": "mcq",
+      "chapter": 6,
+      "chapterName": "Chương 6: Quy định về đơn thuốc và kê đơn thuốc ngoại trú",
+      "category": "Mức độ Khó",
+      "difficulty": "Khó",
+      "sourcePage": 44,
+      "prompt": "Có mấy loại đơn thuốc áp dụng cho các thuốc sau đây: Morphine 10 mg/ống 1ml; diazepam 5mg, pethidine 100 mg/ống 1 ml",
+      "options": [
+        "2",
+        "1",
+        "3",
+        "4"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 384,
+      "type": "mcq",
+      "chapter": 6,
+      "chapterName": "Chương 6: Quy định về đơn thuốc và kê đơn thuốc ngoại trú",
+      "category": "Mức độ Khó",
+      "difficulty": "Khó",
+      "sourcePage": 44,
+      "prompt": "Thuốc nào dưới đây khi mua theo đơn phải ghi bằng chữ về số lượng: Diazepam; Morphine; Cefriaxone; Cloramphenicol, Rifamycine, Diclofenac",
+      "options": [
+        "Morphine",
+        "Diazepam",
+        "Cefriaxone",
+        "Diclofenac"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 385,
+      "type": "mcq",
+      "chapter": 6,
+      "chapterName": "Chương 6: Quy định về đơn thuốc và kê đơn thuốc ngoại trú",
+      "category": "Mức độ Khó",
+      "difficulty": "Khó",
+      "sourcePage": 44,
+      "prompt": "Một bác sĩ kê đơn thuốc trên một đơn có 2 liên cho bệnh nhân A mắc chứng co giật là bé 6 tuổi có nội dung về thuốc: Phenobarbital 100 mg x 10 viên, sau đó ký tên ghi rõ họ tên bác sĩ. Bác sĩ kê đơn trên mắc mấy lỗi",
+      "options": [
+        "3",
+        "1",
+        "2",
+        "4"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 386,
+      "type": "mcq",
+      "chapter": 6,
+      "chapterName": "Chương 6: Quy định về đơn thuốc và kê đơn thuốc ngoại trú",
+      "category": "Mức độ Khó",
+      "difficulty": "Khó",
+      "sourcePage": 44,
+      "prompt": "Một bác sĩ kê đơn thuốc trên một đơn có 2 liên cho bệnh nhân A mắc chứng co giật là bé 6 tuổi có nội dung về thuốc: Phenobarbital 100 mg x 10 viên, sau đó ký tên ghi rõ họ tên bác sĩ. Bác sĩ kê đơn trên mắc đồng thời những lỗi nào sau đây:",
+      "options": [
+        "Sai đơn thuốc, sai hàm lượng cho bệnh nhân là trẻ em, không ghi ngày khám và chưa ghi cách dùng",
+        "Đúng mẫu đơn thuốc hướng thần, chỉ thiếu địa chỉ tạm trú của người bệnh",
+        "Chỉ thiếu số chứng minh nhân dân của người giám hộ, còn mẫu đơn và liều dùng đã đúng",
+        "Không mắc lỗi về mẫu đơn và liều dùng vì đã có đủ 2 liên và chữ ký rõ họ tên bác sĩ"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 387,
+      "type": "mcq",
+      "chapter": 7,
+      "chapterName": "Chương 7: Quy định Danh mục thuốc không kê đơn",
+      "category": "Mức độ Khó",
+      "difficulty": "Khó",
+      "sourcePage": 47,
+      "prompt": "Có bao nhiêu thuốc có tên dưới đây không phải thực hiện theo thông tư 07/2017/TT-BYT: Diclofenac, albendazole, ibuprofen, hoạt huyết dưỡng não, glucophace, gentamycine",
+      "options": [
+        "3",
+        "2",
+        "4",
+        "5"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 388,
+      "type": "mcq",
+      "chapter": 7,
+      "chapterName": "Chương 7: Quy định Danh mục thuốc không kê đơn",
+      "category": "Mức độ Khó",
+      "difficulty": "Khó",
+      "sourcePage": 47,
+      "prompt": "Viết thứ tự các thuốc dưới đây không phải thực hiện theo thông tư 07/2017/TT-BYT: Diclofenac, albendazole, ibuprofen, hoạt huyết dưỡng não, amlodipine, gentamycine",
+      "options": [
+        "Diclofenac, amlodipine, gentamycine",
+        "Albendazole, ibuprofen, hoạt huyết dưỡng não",
+        "Diclofenac, albendazole, amlodipine",
+        "Ibuprofen, amlodipine, gentamycine"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 389,
+      "type": "mcq",
+      "chapter": 8,
+      "chapterName": "Chương 8: Quy định Danh mục thuốc độc, nguyên liệu độc làm thuốc",
+      "category": "Mức độ Khó",
+      "difficulty": "Khó",
+      "sourcePage": 50,
+      "prompt": "Sau khi có đơn kiện của người nhà bệnh nhân về việc bác sĩ sử dụng thuốc cho người nhà họ quá liều độc gây tai biến cho bệnh nhân. Thanh tra sở y tế đã vào cuộc để thanh tra. Đây là loại thanh tra gì?",
+      "options": [
+        "Thanh tra khi có thông tin mới",
+        "Thanh tra định kỳ hằng năm theo kế hoạch",
+        "Thanh tra tiền kiểm trước khi cấp phép hoạt động",
+        "Thanh tra tự nguyện do cơ sở khám chữa bệnh tự rà soát"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 390,
+      "type": "mcq",
+      "chapter": 8,
+      "chapterName": "Chương 8: Quy định Danh mục thuốc độc, nguyên liệu độc làm thuốc",
+      "category": "Mức độ Khó",
+      "difficulty": "Khó",
+      "sourcePage": 50,
+      "prompt": "Sau khi có đơn kiện của người nhà bệnh nhân về việc bác sĩ sử dụng thuốc A cho người nhà họ quá liều độc gây tai biến cho bệnh nhân. Thanh tra Dược thuộc sở y tế đã vào cuộc để thanh tra với nội dung có thể là gì",
+      "options": [
+        "Quy trình sử dụng thuốc độc A theo đúng hướng dẫn điều trị không; Tình trạng thuốc A khi đem sử dụng. Tiền sử sử dụng thuốc A của người bệnh; Tương tác thuốc trong kê đơn các thuốc sử dụng cùng thuốc A.",
+        "Chỉ kiểm tra bảng giá niêm yết bán lẻ thuốc A tại quầy thuốc ngoài khuôn viên bệnh viện",
+        "Chỉ kiểm tra bằng tốt nghiệp đại học và chứng chỉ hành nghề của người giao hàng vận chuyển thuốc",
+        "Chỉ kiểm tra mẫu thiết kế bao bì trung gian và màu sắc chữ in trên nhãn phụ của thuốc A"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 391,
+      "type": "mcq",
+      "chapter": 9,
+      "chapterName": "Chương 9: Thuốc và nguyên liệu làm thuốc phải kiểm soát đặc biệt",
+      "category": "Mức độ Khó",
+      "difficulty": "Khó",
+      "sourcePage": 60,
+      "prompt": "Một dược sĩ được giám đốc bệnh viện giao nhiệm vụ vận chuyển thuốc Seduxen 10 mg/2ml (diazepham) và morphin 10 mg/1ml. Trên đường vận chuyển bị mất hóa đơn, vội vã điện thoại báo cáo giám đốc bệnh viện nên vô tình đi vào đường ngược chiều và bị cảnh sát giao thông giữ lại và đưa về đồn sau khi phát hiện chở 2 thuốc trên. Nhiệm vụ đầu tiên của dược sĩ này là gì?",
+      "options": [
+        "Yêu cầu cảnh sát giao thông lập biên bản đảm bảo lô hàng không bị xâm phạm, mất mát",
+        "Yêu cầu chở lô hàng về bệnh viện để minh chứng mua thuốc cho bệnh viện",
+        "Yêu cầu được chở về công ty dược bán hai thuốc trên để làm minh chứng mua thuốc cho bệnh viện",
+        "Yêu cầu nộp phạt lệ phí do vi phạm luật giao thông"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 392,
+      "type": "mcq",
+      "chapter": 9,
+      "chapterName": "Chương 9: Thuốc và nguyên liệu làm thuốc phải kiểm soát đặc biệt",
+      "category": "Mức độ Khó",
+      "difficulty": "Khó",
+      "sourcePage": 61,
+      "prompt": "Một dược sĩ được giám đốc bệnh viện giao nhiệm vụ vận chuyển thuốc Pethidine 100 mg/2ml và morphin 10 mg/1ml. Trên đường vận chuyển bị mất hóa đơn, vội vã điện thoại báo cáo giám đốc bệnh viện nên vô tình đi vào đường ngược chiều và bị cảnh sát giao thông giữ lại và đưa về đồn sau khi phát hiện chở 2 thuốc trên. Nhiệm vụ của dược sĩ này là gì?",
+      "options": [
+        "Yêu cầu cảnh sát giao thông lập biên bản đảm bảo lô hàng không bị xâm phạm, mất mát, giải trình sự việc, nộp phạt lỗi vi phạm luật giao thông đường bộ và chờ Công an điều tra giải quyết",
+        "Tự ý mang lô thuốc rời khỏi đồn cảnh sát quay về bệnh viện ngay mà không cần lập biên bản",
+        "Giao nộp toàn bộ lô thuốc để tiêu hủy ngay tại chỗ nhằm tránh bị điều tra nguồn gốc thuốc",
+        "Chỉ nộp phạt lỗi đi vào đường ngược chiều rồi tiếp tục vận chuyển thuốc về khoa dược không cần giải trình hóa đơn"
+      ],
+      "correct": 0
     }
   ]
 }

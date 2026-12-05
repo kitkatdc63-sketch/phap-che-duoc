@@ -5,7 +5,19 @@
     "title": "EduQuiz - Ôn Thi Pháp Chế Dược | BY KIETTRAN-D4A",
     "icon": "⚖️",
     "questionBankTotal": 345,
-    "chapterIds": [1, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+    "chapterIds": [
+      1,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
     "note": "Ngân hàng đề gồm 11 chương (Chương 1 và Chương 3 đến Chương 12; không có Chương 2 trong tài liệu gốc), tổng cộng 345 câu hỏi bao quát 12 văn bản quy phạm pháp luật Dược cốt lõi."
   },
   "ranks": [
@@ -87,7 +99,18 @@
             "note": "Cấm bán lẻ thuốc kê đơn không có đơn, bán cao hơn giá kê khai/niêm yết, kinh doanh thuốc chưa phép lưu hành/thuốc thử LS, lợi dụng kê đơn trục lợi; có 3 trường hợp cấm quảng cáo thuốc."
           }
         ],
-        "keywords": ["105/2016/qh13", "luật dược 2016", "06/04/2016", "01/01/2017", "116", "thuốc giả", "dược liệu giả", "cảnh giác dược", "ưu tiên", "hành vi bị nghiêm cấm"]
+        "keywords": [
+          "105/2016/qh13",
+          "luật dược 2016",
+          "06/04/2016",
+          "01/01/2017",
+          "116",
+          "thuốc giả",
+          "dược liệu giả",
+          "cảnh giác dược",
+          "ưu tiên",
+          "hành vi bị nghiêm cấm"
+        ]
       },
       {
         "id": "nd_54_2017",
@@ -117,7 +140,17 @@
             "note": "Dạng bột/cốm pha uống: gói, chai, lọ, túi. Bẫy thi: dạng viên đơn vị nhỏ nhất là viên (KHÔNG phải vỉ); dạng bột pha tiêm là lọ/ống (KHÔNG phải viên)."
           }
         ],
-        "keywords": ["54/2017/nđ-cp", "nghị định 54", "thặng số", "thặng dư", "đơn vị đóng gói nhỏ nhất", "bán thành phẩm", "giá thành", "giá bán lẻ", "145"]
+        "keywords": [
+          "54/2017/nđ-cp",
+          "nghị định 54",
+          "thặng số",
+          "thặng dư",
+          "đơn vị đóng gói nhỏ nhất",
+          "bán thành phẩm",
+          "giá thành",
+          "giá bán lẻ",
+          "145"
+        ]
       },
       {
         "id": "tt_32_2018",
@@ -147,7 +180,16 @@
             "note": "Thuốc chuyên khoa đặc trị/dạng bào chế đặc biệt (ung thư, kháng virus thế hệ mới, kháng sinh thế hệ mới). Rút gọn: thuốc không dùng trực tiếp trên mắt, không giải phóng biến đổi, thuộc DM không kê đơn."
           }
         ],
-        "keywords": ["32/2018/tt-byt", "đăng ký lưu hành", "thẩm định nhanh", "rút gọn", "miễn thử lâm sàng", "cơ quan quản lý tham chiếu", "hội đồng tư vấn", "12 tháng"]
+        "keywords": [
+          "32/2018/tt-byt",
+          "đăng ký lưu hành",
+          "thẩm định nhanh",
+          "rút gọn",
+          "miễn thử lâm sàng",
+          "cơ quan quản lý tham chiếu",
+          "hội đồng tư vấn",
+          "12 tháng"
+        ]
       },
       {
         "id": "tt_01_2018",
@@ -177,7 +219,16 @@
             "note": "Không bắt buộc ghi đầy đủ nhãn theo TT 01/2018 nhưng bắt buộc có bao bì ngoài ghi họ tên và tuổi bệnh nhân để tránh nhầm lẫn khi cấp phát."
           }
         ],
-        "keywords": ["01/2018/tt-byt", "ghi nhãn", "bao bì ngoài", "bao bì trung gian", "tờ hướng dẫn sử dụng", "nhãn phụ", "rx", "để xa tầm tay trẻ em"]
+        "keywords": [
+          "01/2018/tt-byt",
+          "ghi nhãn",
+          "bao bì ngoài",
+          "bao bì trung gian",
+          "tờ hướng dẫn sử dụng",
+          "nhãn phụ",
+          "rx",
+          "để xa tầm tay trẻ em"
+        ]
       },
       {
         "id": "tt_19_2018",
@@ -207,7 +258,16 @@
             "note": "Cơ sở xây dựng danh mục thuốc đấu thầu/đấu thầu tập trung/đàm phán giá; xây dựng danh mục thuốc BHYT; phục vụ đào tạo, giảng dạy tại các trường khối ngành sức khỏe (KHÔNG dùng để phân loại thuốc kê đơn/không kê đơn)."
           }
         ],
-        "keywords": ["19/2018/tt-byt", "danh mục thuốc thiết yếu", "thuốc thiết yếu", "icd-10", "30 nhóm", "tên chung quốc tế", "bảo hiểm y tế", "đấu thầu"]
+        "keywords": [
+          "19/2018/tt-byt",
+          "danh mục thuốc thiết yếu",
+          "thuốc thiết yếu",
+          "icd-10",
+          "30 nhóm",
+          "tên chung quốc tế",
+          "bảo hiểm y tế",
+          "đấu thầu"
+        ]
       },
       {
         "id": "tt_52_2017",
@@ -237,7 +297,20 @@
             "note": "Đơn có giá trị mua, lĩnh trong 5 ngày kể từ ngày kê đơn. Cơ sở pha chế, cấp, bán lẻ lưu toàn bộ đơn 'N', 'H' trong 2 năm kể từ khi thuốc hết hạn sử dụng."
           }
         ],
-        "keywords": ["52/2017/tt-byt", "đơn thuốc", "kê đơn", "ngoại trú", "gây nghiện", "hướng thần", "tiền chất", "5 ngày", "7 ngày", "10 ngày", "2 năm", "thực phẩm chức năng"]
+        "keywords": [
+          "52/2017/tt-byt",
+          "đơn thuốc",
+          "kê đơn",
+          "ngoại trú",
+          "gây nghiện",
+          "hướng thần",
+          "tiền chất",
+          "5 ngày",
+          "7 ngày",
+          "10 ngày",
+          "2 năm",
+          "thực phẩm chức năng"
+        ]
       },
       {
         "id": "tt_07_2017",
@@ -267,7 +340,13 @@
             "note": "Vị thuốc cổ truyền được phân loại là không kê đơn nếu không được sản xuất, chế biến từ dược liệu thuộc danh mục dược liệu độc do Bộ Y tế ban hành."
           }
         ],
-        "keywords": ["07/2017/tt-byt", "không kê đơn", "243", "vị thuốc cổ truyền", "danh mục dược liệu độc"]
+        "keywords": [
+          "07/2017/tt-byt",
+          "không kê đơn",
+          "243",
+          "vị thuốc cổ truyền",
+          "danh mục dược liệu độc"
+        ]
       },
       {
         "id": "tt_06_2017",
@@ -292,7 +371,15 @@
             "note": "Là cơ sở để cơ quan QLNN thực hiện quản lý thuốc độc, nguyên liệu độc làm thuốc trong mọi khâu từ sản xuất, kinh doanh, kê đơn đến thanh tra, xử lý vi phạm."
           }
         ],
-        "keywords": ["06/2017/tt-byt", "thuốc độc", "nguyên liệu độc", "ung thư", "sinh sản", "liều thấp", "bảy"]
+        "keywords": [
+          "06/2017/tt-byt",
+          "thuốc độc",
+          "nguyên liệu độc",
+          "ung thư",
+          "sinh sản",
+          "liều thấp",
+          "bảy"
+        ]
       },
       {
         "id": "tt_20_2017",
@@ -322,7 +409,18 @@
             "note": "Đ16 áp dụng cho cơ sở dịch vụ bảo quản, thử lâm sàng, thử tương đương sinh học, kiểm nghiệm; Đ17 cho CS KBCB, cai nghiện bắt buộc, nghiên cứu, đào tạo."
           }
         ],
-        "keywords": ["20/2017/tt-byt", "kiểm soát đặc biệt", "dược chất gây nghiện", "dược chất hướng thần", "tiền chất dùng làm thuốc", "chất bị cấm", "thuốc phóng xạ", "khoa dược bệnh viện", "trung cấp ngành dược", "hồ sơ sổ sách"]
+        "keywords": [
+          "20/2017/tt-byt",
+          "kiểm soát đặc biệt",
+          "dược chất gây nghiện",
+          "dược chất hướng thần",
+          "tiền chất dùng làm thuốc",
+          "chất bị cấm",
+          "thuốc phóng xạ",
+          "khoa dược bệnh viện",
+          "trung cấp ngành dược",
+          "hồ sơ sổ sách"
+        ]
       },
       {
         "id": "tt_13_2018",
@@ -352,7 +450,16 @@
             "note": "Phân biệt rõ: thành phẩm/chế phẩm thuốc cổ truyền lưu thêm 12 tháng sau khi hết hạn dùng; dược liệu, vị thuốc cổ truyền lưu đến khi hết hạn dùng của chính dược liệu/vị thuốc đó."
           }
         ],
-        "keywords": ["13/2018/tt-byt", "dược liệu", "thuốc cổ truyền", "3 tháng", "12 tháng", "dược điển", "cục quản lý y, dược cổ truyền", "nguồn gốc"]
+        "keywords": [
+          "13/2018/tt-byt",
+          "dược liệu",
+          "thuốc cổ truyền",
+          "3 tháng",
+          "12 tháng",
+          "dược điển",
+          "cục quản lý y, dược cổ truyền",
+          "nguồn gốc"
+        ]
       },
       {
         "id": "tt_11_2018",
@@ -382,7 +489,17 @@
             "note": "Thuốc bị thu hồi chỉ được phép khắc phục hoặc tái xuất trong trường hợp vi phạm chất lượng Mức độ 3. ICH = Hội nghị quốc tế về hài hòa các thủ tục đăng ký dược phẩm sử dụng cho con người."
           }
         ],
-        "keywords": ["11/2018/tt-byt", "chất lượng thuốc", "24 giờ", "mức độ 3", "12 tháng", "3 bước", "thu hồi thuốc", "ich", "kiểm nghiệm"]
+        "keywords": [
+          "11/2018/tt-byt",
+          "chất lượng thuốc",
+          "24 giờ",
+          "mức độ 3",
+          "12 tháng",
+          "3 bước",
+          "thu hồi thuốc",
+          "ich",
+          "kiểm nghiệm"
+        ]
       },
       {
         "id": "tt_02_2018",
@@ -412,7 +529,17 @@
             "note": "KHÔNG công bố họ tên người bán lẻ hay sơ đồ vị trí sắp xếp thuốc tại cơ sở bán lẻ."
           }
         ],
-        "keywords": ["02/2018/tt-byt", "gpp", "bán lẻ thuốc", "03 năm", "30 ngày", "90%", "80%", "sở y tế", "điểm không chấp nhận"]
+        "keywords": [
+          "02/2018/tt-byt",
+          "gpp",
+          "bán lẻ thuốc",
+          "03 năm",
+          "30 ngày",
+          "90%",
+          "80%",
+          "sở y tế",
+          "điểm không chấp nhận"
+        ]
       }
     ],
     "retailMarkupRules": {
@@ -468,11 +595,26 @@
         }
       ],
       "smallestPackagingUnits": [
-        { "dosageForm": "Dạng viên", "unit": "Viên (không tính theo vỉ)" },
-        { "dosageForm": "Dạng lỏng", "unit": "Ống, chai, lọ, túi, ống tiêm, bơm tiêm đóng sẵn thuốc" },
-        { "dosageForm": "Dạng bột, cốm pha uống", "unit": "Gói, chai, lọ, túi" },
-        { "dosageForm": "Dạng kem, mỡ, gel dùng ngoài", "unit": "Tuýp, lọ" },
-        { "dosageForm": "Dạng bột pha tiêm", "unit": "Lọ, ống (không phải viên)" }
+        {
+          "dosageForm": "Dạng viên",
+          "unit": "Viên (không tính theo vỉ)"
+        },
+        {
+          "dosageForm": "Dạng lỏng",
+          "unit": "Ống, chai, lọ, túi, ống tiêm, bơm tiêm đóng sẵn thuốc"
+        },
+        {
+          "dosageForm": "Dạng bột, cốm pha uống",
+          "unit": "Gói, chai, lọ, túi"
+        },
+        {
+          "dosageForm": "Dạng kem, mỡ, gel dùng ngoài",
+          "unit": "Tuýp, lọ"
+        },
+        {
+          "dosageForm": "Dạng bột pha tiêm",
+          "unit": "Lọ, ống (không phải viên)"
+        }
       ]
     }
   },
@@ -483,7 +625,15 @@
       "title": "Chương 1: Luật Dược 105/2016/QH13 & Nghị định 54/2017/NĐ-CP",
       "category": "ch1",
       "categoryName": "Chương 1: Luật Dược & NĐ 54",
-      "tags": ["luật dược", "105/2016/qh13", "54/2017/nđ-cp", "thặng số bán lẻ", "thuốc giả", "hành vi cấm", "chính sách"],
+      "tags": [
+        "luật dược",
+        "105/2016/qh13",
+        "54/2017/nđ-cp",
+        "thặng số bán lẻ",
+        "thuốc giả",
+        "hành vi cấm",
+        "chính sách"
+      ],
       "points": [
         "Luật Dược 105/2016/QH13 (thay Luật Dược 2005): ban hành 06/04/2016, hiệu lực 01/01/2017, gồm 14 chương và 116 điều; Bộ Y tế chịu trách nhiệm trước Chính phủ QLNN về dược.",
         "Phạm vi gồm quản lý thuốc tại CS KBCB, không gồm thực phẩm bảo vệ sức khỏe & mỹ phẩm. Điểm mới so với 2005: bổ sung Thuốc cổ truyền & Thuốc phóng xạ.",
@@ -498,7 +648,15 @@
       "title": "Chương 3: Đăng Ký Lưu Hành Thuốc, Nguyên Liệu Làm Thuốc (TT 32/2018)",
       "category": "ch3",
       "categoryName": "Chương 3: Đăng ký lưu hành",
-      "tags": ["32/2018/tt-byt", "đăng ký lưu hành", "thẩm định nhanh", "rút gọn", "miễn thử", "12 tháng", "30 ngày"],
+      "tags": [
+        "32/2018/tt-byt",
+        "đăng ký lưu hành",
+        "thẩm định nhanh",
+        "rút gọn",
+        "miễn thử",
+        "12 tháng",
+        "30 ngày"
+      ],
       "points": [
         "TT 32/2018/TT-BYT: ban hành 12/11/2018, hiệu lực 01/09/2019, gồm 7 chương và 50 điều (Ch3 Hồ sơ ĐK có 4 mục: Chung → Hóa dược/Vắc xin/Sinh phẩm → Dược liệu → Nguyên liệu).",
         "Thời hạn giải quyết: Cấp GĐKLH tối đa 12 tháng (trừ Đ41); Cục QLD trả lời hồ sơ chưa đạt trong 02 tháng từ khi nhận biên bản; ra QĐ/trả lời trong 30 ngày sau họp Hội đồng (họp hợp lệ khi >= 2/3 thành viên).",
@@ -513,7 +671,14 @@
       "title": "Chương 4: Ghi Nhãn Thuốc, Nguyên Liệu & Tờ HDSD (TT 01/2018)",
       "category": "ch4",
       "categoryName": "Chương 4: Ghi nhãn & Tờ HDSD",
-      "tags": ["01/2018/tt-byt", "ghi nhãn", "bao bì ngoài", "bao bì trung gian", "tờ hướng dẫn", "rx"],
+      "tags": [
+        "01/2018/tt-byt",
+        "ghi nhãn",
+        "bao bì ngoài",
+        "bao bì trung gian",
+        "tờ hướng dẫn",
+        "rx"
+      ],
       "points": [
         "TT 01/2018/TT-BYT: ban hành 18/01/2018, hiệu lực 01/06/2018, gồm 4 chương (Quy định chung → Nội dung nhãn/HDSD → Cách ghi nhãn/HDSD → Điều khoản thi hành), quy định 4 loại nhãn.",
         "Định lượng nội dung: Nhãn bao bì ngoài gồm 11 nội dung; Nhãn bao bì trung gian tối thiểu 3 nội dung (Tên thuốc, Số lô SX, Hạn dùng); Tờ HDSD gồm 18 nội dung.",
@@ -528,7 +693,14 @@
       "title": "Chương 5: Danh Mục Thuốc Thiết Yếu (TT 19/2018)",
       "category": "ch5",
       "categoryName": "Chương 5: Thuốc thiết yếu",
-      "tags": ["19/2018/tt-byt", "thiết yếu", "icd-10", "30 nhóm", "inn", "bảo hiểm y tế"],
+      "tags": [
+        "19/2018/tt-byt",
+        "thiết yếu",
+        "icd-10",
+        "30 nhóm",
+        "inn",
+        "bảo hiểm y tế"
+      ],
       "points": [
         "TT 19/2018/TT-BYT: ban hành 30/08/2018, hiệu lực 15/10/2018, gồm 7 điều (Đ1 Phạm vi → Đ2 Nguyên tắc & tiêu chí → Đ3 Danh mục → Đ4 Sử dụng danh mục).",
         "Con số cốt lõi: 3 nguyên tắc xây dựng, 2 danh mục thuốc (Hóa dược/Sinh phẩm/Vắc xin & Cổ truyền/Dược liệu), chia thành 30 nhóm thuốc theo phân loại ICD-10.",
@@ -543,7 +715,17 @@
       "title": "Chương 6: Đơn Thuốc & Kê Đơn Ngoại Trú (TT 52/2017)",
       "category": "ch6",
       "categoryName": "Chương 6: Kê đơn ngoại trú",
-      "tags": ["52/2017/tt-byt", "đơn thuốc", "gây nghiện", "hướng thần", "tiền chất", "5 ngày", "7 ngày", "10 ngày", "2 năm"],
+      "tags": [
+        "52/2017/tt-byt",
+        "đơn thuốc",
+        "gây nghiện",
+        "hướng thần",
+        "tiền chất",
+        "5 ngày",
+        "7 ngày",
+        "10 ngày",
+        "2 năm"
+      ],
       "points": [
         "TT 52/2017/TT-BYT: ban hành 29/12/2017, hiệu lực 01/03/2018, gồm 17 điều, áp dụng 6 đối tượng, có 3 mẫu đơn (Đơn thuốc, Đơn 'N' gây nghiện, Đơn 'H' hướng thần/tiền chất) và 9 nguyên tắc kê đơn (10 khoản).",
         "Không được kê vào đơn: Thực phẩm chức năng (TPCN), mỹ phẩm và các chất không nhằm mục đích phòng/chữa bệnh. Thuốc nhiều hoạt chất/sinh phẩm ghi tên thương mại; có thuốc độc phải ghi thuốc độc trước.",
@@ -558,7 +740,13 @@
       "title": "Chương 7: Danh Mục Thuốc Không Kê Đơn – OTC (TT 07/2017)",
       "category": "ch7",
       "categoryName": "Chương 7: Thuốc không kê đơn",
-      "tags": ["07/2017/tt-byt", "không kê đơn", "otc", "243", "vị thuốc cổ truyền"],
+      "tags": [
+        "07/2017/tt-byt",
+        "không kê đơn",
+        "otc",
+        "243",
+        "vị thuốc cổ truyền"
+      ],
       "points": [
         "TT 07/2017/TT-BYT: ban hành 03/05/2017, hiệu lực 01/07/2017 (Đ1 Phạm vi → Đ2 Nguyên tắc & tiêu chí → Đ3 Danh mục → Đ4 Mục đích ban hành: 2 mục đích).",
         "Gồm 243 thuốc thuộc Danh mục thuốc hóa dược và sinh phẩm không kê đơn.",
@@ -573,7 +761,14 @@
       "title": "Chương 8: Danh Mục Thuốc Độc, Nguyên Liệu Độc (TT 06/2017)",
       "category": "ch8",
       "categoryName": "Chương 8: Thuốc độc",
-      "tags": ["06/2017/tt-byt", "thuốc độc", "nguyên liệu độc", "bảy", "ung thư", "sinh sản"],
+      "tags": [
+        "06/2017/tt-byt",
+        "thuốc độc",
+        "nguyên liệu độc",
+        "bảy",
+        "ung thư",
+        "sinh sản"
+      ],
       "points": [
         "TT 06/2017/TT-BYT: ban hành 03/05/2017, hiệu lực 01/07/2017, gồm 7 điều (lưu ý câu điền khuyết yêu cầu viết chữ thường: 'bảy').",
         "Thứ tự 4 điều chính: Đ1 Phạm vi điều chỉnh → Đ2 Nguyên tắc xây dựng & tiêu chí lựa chọn → Đ3 Danh mục thuốc độc, nguyên liệu độc làm thuốc → Đ4 Mục đích ban hành.",
@@ -588,7 +783,16 @@
       "title": "Chương 9: Thuốc & Nguyên Liệu Phải Kiểm Soát Đặc Biệt (TT 20/2017)",
       "category": "ch9",
       "categoryName": "Chương 9: Kiểm soát đặc biệt",
-      "tags": ["20/2017/tt-byt", "kiểm soát đặc biệt", "43 dược chất", "70 dược chất", "8 tiền chất", "60 chất cấm", "đại học", "trung cấp"],
+      "tags": [
+        "20/2017/tt-byt",
+        "kiểm soát đặc biệt",
+        "43 dược chất",
+        "70 dược chất",
+        "8 tiền chất",
+        "60 chất cấm",
+        "đại học",
+        "trung cấp"
+      ],
       "points": [
         "TT 20/2017/TT-BYT: ban hành 10/05/2017, hiệu lực 01/07/2017, gồm 5 chương và 22 điều; phạm vi gồm 4 nội dung, 3 đối tượng áp dụng; Điều 3 phân loại 7 nhóm thuốc KSĐB.",
         "4 Danh mục định lượng bắt buộc thuộc: 43 dược chất gây nghiện • 70 dược chất hướng thần • 8 tiền chất dùng làm thuốc • 60 thuốc/dược chất thuộc danh mục chất bị cấm sử dụng trong một số ngành, lĩnh vực.",
@@ -603,7 +807,14 @@
       "title": "Chương 10: Chất Lượng Dược Liệu, Thuốc Cổ Truyền (TT 13/2018)",
       "category": "ch10",
       "categoryName": "Chương 10: Chất lượng dược liệu",
-      "tags": ["13/2018/tt-byt", "dược liệu", "thuốc cổ truyền", "3 tháng", "12 tháng", "dược điển"],
+      "tags": [
+        "13/2018/tt-byt",
+        "dược liệu",
+        "thuốc cổ truyền",
+        "3 tháng",
+        "12 tháng",
+        "dược điển"
+      ],
       "points": [
         "TT 13/2018/TT-BYT: ban hành 15/05/2018, hiệu lực 30/06/2018, gồm 6 chương và 24 điều (Ch2 Áp dụng TCCL → Ch3 Quản lý CL → Ch4 Nguồn gốc xuất xứ → Ch5 Thu hồi & xử lý).",
         "Dược điển áp dụng: Dược điển Việt Nam hoặc dược điển tham chiếu (Trung Quốc, Châu Âu, Anh, Mỹ, Nhật Bản). Kiểm nghiệm thực hiện tại phòng đạt Thực hành tốt phòng thí nghiệm (GLP).",
@@ -618,7 +829,15 @@
       "title": "Chương 11: Chất Lượng Thuốc, Nguyên Liệu Làm Thuốc (TT 11/2018)",
       "category": "ch11",
       "categoryName": "Chương 11: Chất lượng thuốc",
-      "tags": ["11/2018/tt-byt", "chất lượng thuốc", "24 giờ", "12 tháng", "mức độ 3", "3 bước", "thu hồi"],
+      "tags": [
+        "11/2018/tt-byt",
+        "chất lượng thuốc",
+        "24 giờ",
+        "12 tháng",
+        "mức độ 3",
+        "3 bước",
+        "thu hồi"
+      ],
       "points": [
         "TT 11/2018/TT-BYT: ban hành 04/05/2018, hiệu lực 20/06/2018, gồm 5 chương và 19 điều (Ch1 Quy định chung → Ch2 Áp dụng TCCL → Ch3 Kiểm nghiệm → Ch4 Thu hồi & xử lý vi phạm → Ch5 Điều khoản thi hành).",
         "Kiểm nghiệm & Lưu mẫu: CSSX, NK lưu mẫu thuốc thành phẩm 12 tháng sau khi hết hạn dùng. Viện Kiểm định Quốc gia vắc xin & sinh phẩm y tế kiểm định qua 3 bước.",
@@ -633,7 +852,16 @@
       "title": "Chương 12: Thực Hành Tốt Cơ Sở Bán Lẻ Thuốc – GPP (TT 02/2018)",
       "category": "ch12",
       "categoryName": "Chương 12: GPP bán lẻ",
-      "tags": ["02/2018/tt-byt", "gpp", "bán lẻ thuốc", "03 năm", "30 ngày", "90%", "80%", "sở y tế"],
+      "tags": [
+        "02/2018/tt-byt",
+        "gpp",
+        "bán lẻ thuốc",
+        "03 năm",
+        "30 ngày",
+        "90%",
+        "80%",
+        "sở y tế"
+      ],
       "points": [
         "TT 02/2018/TT-BYT: ban hành 22/01/2018, hiệu lực 08/03/2018, gồm 6 chương và 17 điều (Ch2 Ban hành/áp dụng → Ch3 Đánh giá đáp ứng Đ5–Đ8 → Ch4 Duy trì đáp ứng Đ9+ → Ch5 Đoàn đánh giá).",
         "Thẩm quyền & Chu kỳ: Cơ sở bán lẻ nộp hồ sơ đánh giá GPP tại Sở Y tế; đánh giá định kỳ duy trì đáp ứng mỗi 03 năm; phải nộp hồ sơ tối thiểu 30 ngày trước thời điểm đánh giá theo kế hoạch.",
