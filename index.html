@@ -477,6 +477,7 @@
     ],
     "keywords": [
       "54/2017/nđ-cp",
+      "nghị định 54",
       "thặng số",
       "thặng dư",
       "đơn vị đóng gói nhỏ nhất",
@@ -1121,10 +1122,10 @@
     "tags": [
       "20/2017/tt-byt",
       "kiểm soát đặc biệt",
-      "43",
-      "70",
-      "8",
-      "60",
+      "43 dược chất",
+      "70 dược chất",
+      "8 tiền chất",
+      "60 chất cấm",
       "đại học",
       "trung cấp"
     ],
@@ -1268,10 +1269,23 @@
     }
 
     const NUMBER_WORD_EQUIV = {
-      'một': '1',
-      '1': 'một',
-      'ba': '3',
-      '3': 'ba'
+      'không': '0', '0': 'không',
+      'một': '1', '1': 'một',
+      'hai': '2', '2': 'hai',
+      'ba': '3', '3': 'ba',
+      'bốn': '4', '4': 'bốn',
+      'năm': '5', '5': 'năm',
+      'sáu': '6', '6': 'sáu',
+      'bảy': '7', 'bẩy': '7', '7': 'bảy',
+      'tám': '8', '8': 'tám',
+      'chín': '9', '9': 'chín',
+      'mười': '10', '10': 'mười',
+      'mười một': '11', '11': 'mười một',
+      'mười bốn': '14', '14': 'mười bốn',
+      'mười bảy': '17', '17': 'mười bảy',
+      'mười chín': '19', '19': 'mười chín',
+      'hai mươi hai': '22', '22': 'hai mươi hai',
+      'hai mươi tư': '24', '24': 'hai mươi tư'
     };
 
     const VN_TONE_RE = /[\u0300\u0301\u0303\u0309\u0323]/g;
@@ -1315,8 +1329,13 @@
       const t = normalizeBlankSegment(targetPart);
       if (!u || !t) return false;
       if (u === t) return true;
-      const rawTarget = String(targetPart || '').normalize('NFC').replace(/^\{+|\}+$/g, '').trim().toLowerCase();
-      if (NUMBER_WORD_EQUIV[rawTarget] && normalizeBlankSegment(NUMBER_WORD_EQUIV[rawTarget]) === u) return true;
+      const rawTarget = String(targetPart || '').normalize('NFC').replace(/^\{+|\}+$/g, '').trim().toLowerCase().replace(/\s+/g, ' ');
+      const rawUser = String(userPart || '').normalize('NFC').replace(/^\{+|\}+$/g, '').trim().toLowerCase().replace(/\s+/g, ' ');
+      const eqT = NUMBER_WORD_EQUIV[rawTarget];
+      const eqU = NUMBER_WORD_EQUIV[rawUser];
+      if (eqT && normalizeBlankSegment(eqT) === u) return true;
+      if (eqU && normalizeBlankSegment(eqU) === t) return true;
+      if (eqT && eqU && normalizeBlankSegment(eqT) === normalizeBlankSegment(eqU)) return true;
       return false;
     }
 
@@ -6303,7 +6322,8 @@
         if (activePracticeFilter) {
           setPracticeQuestions(prev => [...prev].sort((a, b) => a.id - b.id));
         } else if (activeLabFilter) {
-          setPracticeQuestions(RAW_QUESTIONS.filter(q => activeLabFilter.keywords.some(kw => getQuestionSearchText(q).includes(kw))));
+          const kwMatched = RAW_QUESTIONS.filter(q => (activeLabFilter.keywords || []).some(kw => getQuestionSearchText(q).includes(kw)));
+          setPracticeQuestions(kwMatched.length > 0 ? kwMatched : (activeLabFilter.chapterId ? RAW_QUESTIONS.filter(q => q.chapter === activeLabFilter.chapterId) : [...RAW_QUESTIONS]));
         } else if (selectedChapter === 'all') {
           setPracticeQuestions([...RAW_QUESTIONS]);
         } else {
@@ -6935,7 +6955,7 @@
           case 'answered':
             return { icon: '🟢', label: 'câu đã làm', btnText: 'Xem lại các câu đã làm', toastText: 'câu đã làm', badgeText: '🟢 Lọc: Câu đã làm', badgeClass: 'bg-emerald-500/15 text-emerald-800 dark:text-emerald-300 border-emerald-500/25' };
           case 'review':
-            return { icon: '⚠️', label: 'câu lưu ý gốc', btnText: 'Ôn 17 câu lưu ý đề gốc', toastText: 'câu lưu ý đề gốc', badgeText: '⚠️ Lọc: Lưu ý đề gốc', badgeClass: 'bg-orange-500/15 text-orange-700 dark:text-orange-300 border-orange-500/25' };
+            return { icon: '⚠️', label: 'câu lưu ý gốc', btnText: 'Ôn các câu lưu ý đề gốc', toastText: 'câu lưu ý đề gốc', badgeText: '⚠️ Lọc: Lưu ý đề gốc', badgeClass: 'bg-orange-500/15 text-orange-700 dark:text-orange-300 border-orange-500/25' };
           default:
             return null;
         }
@@ -7662,9 +7682,18 @@
       const matchedHandbookItems = useMemo(() => {
         if (!currentQ) return [];
         const fullText = getQuestionSearchText(currentQ);
-        return [...HANDBOOK_ITEMS, ...userCustomMnemonics].filter(m =>
-          Array.isArray(m.tags) && m.tags.some(tag => fullText.includes(tag.toLowerCase()))
+        const chapterCat = 'ch' + currentQ.chapter;
+        const candidates = [...HANDBOOK_ITEMS, ...userCustomMnemonics].filter(m =>
+          m.chapterId === currentQ.chapter ||
+          m.category === chapterCat ||
+          (Array.isArray(m.tags) && m.tags.some(tag => fullText.includes(tag.toLowerCase())))
         );
+        return candidates.sort((a, b) => {
+          const aOwn = (a.chapterId === currentQ.chapter || a.category === chapterCat) ? 1 : 0;
+          const bOwn = (b.chapterId === currentQ.chapter || b.category === chapterCat) ? 1 : 0;
+          if (aOwn !== bOwn) return bOwn - aOwn;
+          return (b.isCustom ? 1 : 0) - (a.isCustom ? 1 : 0);
+        });
       }, [currentQ, userCustomMnemonics]);
 
       const formatTime = (secs) => {
@@ -8847,7 +8876,7 @@
                   {renderPromptWithHighlightedBlanks(currentQ)}
                 </h3>
 
-                {/* COLLAPSIBLE CLINICAL HANDBOOK HINT */}
+                {/* COLLAPSIBLE LAW HANDBOOK HINT */}
                 {(mode !== 'exam' || examSubmitted) && matchedHandbookItems.length > 0 && (
                   <div className="mb-4 rounded-2xl border border-amber-500/25 bg-amber-500/[0.06] dark:bg-amber-500/[0.1] p-3 text-amber-950 dark:text-amber-100">
                     <div

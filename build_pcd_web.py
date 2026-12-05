@@ -954,6 +954,15 @@ def main() -> None:
     # 12. Filter by Law Reference group & chapter wording
     html = replace_once(
         html,
+        """        } else if (activeLabFilter) {
+          setPracticeQuestions(RAW_QUESTIONS.filter(q => activeLabFilter.keywords.some(kw => getQuestionSearchText(q).includes(kw))));""",
+        """        } else if (activeLabFilter) {
+          const kwMatched = RAW_QUESTIONS.filter(q => (activeLabFilter.keywords || []).some(kw => getQuestionSearchText(q).includes(kw)));
+          setPracticeQuestions(kwMatched.length > 0 ? kwMatched : (activeLabFilter.chapterId ? RAW_QUESTIONS.filter(q => q.chapter === activeLabFilter.chapterId) : [...RAW_QUESTIONS]));""",
+        "handleResetOrder activeLabFilter",
+    )
+    html = replace_once(
+        html,
         """      const handleFilterByLabGroup = (group) => {
         const matched = RAW_QUESTIONS.filter(q => group.keywords.some(kw => getQuestionSearchText(q).includes(kw)));
         if (matched.length > 0) {
@@ -1004,7 +1013,61 @@ def main() -> None:
         "handleResetChapterProgress empty toast",
     )
 
-    # 13. Backup metadata & handbook matching
+    # 13. Backup metadata, handbook matching, fill_blank number-word equiv & review label
+    html = replace_once(
+        html,
+        """    const NUMBER_WORD_EQUIV = {
+      'một': '1',
+      '1': 'một',
+      'ba': '3',
+      '3': 'ba'
+    };""",
+        """    const NUMBER_WORD_EQUIV = {
+      'không': '0', '0': 'không',
+      'một': '1', '1': 'một',
+      'hai': '2', '2': 'hai',
+      'ba': '3', '3': 'ba',
+      'bốn': '4', '4': 'bốn',
+      'năm': '5', '5': 'năm',
+      'sáu': '6', '6': 'sáu',
+      'bảy': '7', 'bẩy': '7', '7': 'bảy',
+      'tám': '8', '8': 'tám',
+      'chín': '9', '9': 'chín',
+      'mười': '10', '10': 'mười',
+      'mười một': '11', '11': 'mười một',
+      'mười bốn': '14', '14': 'mười bốn',
+      'mười bảy': '17', '17': 'mười bảy',
+      'mười chín': '19', '19': 'mười chín',
+      'hai mươi hai': '22', '22': 'hai mươi hai',
+      'hai mươi tư': '24', '24': 'hai mươi tư'
+    };""",
+        "NUMBER_WORD_EQUIV",
+    )
+    html = replace_once(
+        html,
+        """      const rawTarget = String(targetPart || '').normalize('NFC').replace(/^\\{+|\\}+$/g, '').trim().toLowerCase();
+      if (NUMBER_WORD_EQUIV[rawTarget] && normalizeBlankSegment(NUMBER_WORD_EQUIV[rawTarget]) === u) return true;""",
+        """      const rawTarget = String(targetPart || '').normalize('NFC').replace(/^\\{+|\\}+$/g, '').trim().toLowerCase().replace(/\\s+/g, ' ');
+      const rawUser = String(userPart || '').normalize('NFC').replace(/^\\{+|\\}+$/g, '').trim().toLowerCase().replace(/\\s+/g, ' ');
+      const eqT = NUMBER_WORD_EQUIV[rawTarget];
+      const eqU = NUMBER_WORD_EQUIV[rawUser];
+      if (eqT && normalizeBlankSegment(eqT) === u) return true;
+      if (eqU && normalizeBlankSegment(eqU) === t) return true;
+      if (eqT && eqU && normalizeBlankSegment(eqT) === normalizeBlankSegment(eqU)) return true;""",
+        "singleBlankMatch symmetric number-word equiv",
+    )
+    html = replace_once(
+        html,
+        "btnText: 'Ôn 17 câu lưu ý đề gốc'",
+        "btnText: 'Ôn các câu lưu ý đề gốc'",
+        "Matrix review filter label",
+    )
+    html = replace_once(
+        html,
+        "{/* COLLAPSIBLE CLINICAL HANDBOOK HINT */}",
+        "{/* COLLAPSIBLE LAW HANDBOOK HINT */}",
+        "Handbook hint comment",
+    )
     html = replace_once(
         html,
         "appName: 'EduQuiz Dược Lâm Sàng - BY KIETTRAN-D4A',",
@@ -1019,8 +1082,29 @@ def main() -> None:
     )
     html = replace_once(
         html,
-        "return [...CLINICAL_HANDBOOK_ITEMS, ...userCustomMnemonics].filter(m =>",
-        "return [...HANDBOOK_ITEMS, ...userCustomMnemonics].filter(m =>",
+        """      const matchedHandbookItems = useMemo(() => {
+        if (!currentQ) return [];
+        const fullText = getQuestionSearchText(currentQ);
+        return [...CLINICAL_HANDBOOK_ITEMS, ...userCustomMnemonics].filter(m =>
+          Array.isArray(m.tags) && m.tags.some(tag => fullText.includes(tag.toLowerCase()))
+        );
+      }, [currentQ, userCustomMnemonics]);""",
+        """      const matchedHandbookItems = useMemo(() => {
+        if (!currentQ) return [];
+        const fullText = getQuestionSearchText(currentQ);
+        const chapterCat = 'ch' + currentQ.chapter;
+        const candidates = [...HANDBOOK_ITEMS, ...userCustomMnemonics].filter(m =>
+          m.chapterId === currentQ.chapter ||
+          m.category === chapterCat ||
+          (Array.isArray(m.tags) && m.tags.some(tag => fullText.includes(tag.toLowerCase())))
+        );
+        return candidates.sort((a, b) => {
+          const aOwn = (a.chapterId === currentQ.chapter || a.category === chapterCat) ? 1 : 0;
+          const bOwn = (b.chapterId === currentQ.chapter || b.category === chapterCat) ? 1 : 0;
+          if (aOwn !== bOwn) return bOwn - aOwn;
+          return (b.isCustom ? 1 : 0) - (a.isCustom ? 1 : 0);
+        });
+      }, [currentQ, userCustomMnemonics]);""",
         "matchedHandbookItems",
     )
 
@@ -1120,6 +1204,8 @@ def main() -> None:
         r"Creatinin",
         r"tiiny\.site",
         r"\bOTP\b",
+        r"Ôn 17 câu",
+        r"CLINICAL",
         r"will-change:\s*transform",
         r"data-presets",
         r"data-compact",
