@@ -640,7 +640,7 @@
       "category": "Mức độ Trung bình",
       "difficulty": "Trung bình",
       "sourcePage": 8,
-      "prompt": "Trong Luật Dược 2016: Đây là khái niệm của nào? Là hoạt động nghiên cứu khoa học và thực hành dược về tư vấn sử dụng thuốc hợp lý, an toàn, hiệu quả nhắm tối ưu hóa việc sử dụng thuốc",
+      "prompt": "Trong Luật Dược 2016: Đây là khái niệm của nào? Là hoạt động nghiên cứu khoa học và thực hành dược về tư vấn sử dụng thuốc hợp lý, an toàn, hiệu quả nhằm tối ưu hóa việc sử dụng thuốc",
       "options": [
         "Dược lâm sàng",
         "Dược lý",
@@ -678,7 +678,7 @@
       "options": [
         "Sản xuất, tiêu thụ sản phẩm, cung ứng dịch vụ, thuốc và nguyên liệu làm thuốc",
         "Sản xuất và tiêu thụ sản phẩm",
-        "Tiêu thụ sản phẩm hoặc cung ứng dịch vụ,",
+        "Tiêu thụ sản phẩm hoặc cung ứng dịch vụ",
         "Thuốc và nguyên liệu làm thuốc"
       ],
       "correct": 0
@@ -837,7 +837,8 @@
         "11"
       ],
       "rawAnswer": "{11}",
-      "hint": "Điền từ/cụm từ còn thiếu tương ứng với dấu ……"
+      "hint": "Điền từ/cụm từ còn thiếu tương ứng với dấu ……",
+      "examNote": "Đáp án theo đề trường bám Luật Dược 105/2016/QH13 là 11 khoản. Lưu ý cập nhật pháp luật mới: Luật 44/2024/QH15 (hiệu lực 01/07/2025) đã thay thế Điều 7 thành 10 khoản."
     },
     {
       "id": 40,
@@ -943,7 +944,7 @@
       "category": "Mức độ Khó",
       "difficulty": "Khó",
       "sourcePage": 12,
-      "prompt": "Theo Luật dược 2016, thuốc tiền chất được xếp và nhóm thuốc nào?",
+      "prompt": "Theo Luật dược 2016, thuốc tiền chất được xếp vào nhóm thuốc nào?",
       "options": [
         "Thuốc phải kiểm soát đặc biệt",
         "Thuốc độc",
@@ -1001,7 +1002,8 @@
         "14",
         "17"
       ],
-      "correct": 0
+      "correct": 0,
+      "examNote": "Đáp án theo đề trường bám Luật Dược 105/2016/QH13 là 16 khoản. Lưu ý cập nhật pháp luật mới: Luật 44/2024/QH15 (hiệu lực 01/07/2025) bổ sung khoản 17–19 về thương mại điện tử dược, nâng Điều 6 thành 19 khoản cấm."
     },
     {
       "id": 50,
@@ -1081,7 +1083,7 @@
         },
         {
           "id": "d",
-          "text": "Thuốc dạng phối hợp có chứa chất gây nghiên là thuốc có nhiều dược chất trong đó có dược chất là tiền chất với nồng độ, hàm lượng theo quy định của Bộ trưởng Bộ Y tế",
+          "text": "Thuốc dạng phối hợp có chứa chất gây nghiện là thuốc có nhiều dược chất trong đó có dược chất là tiền chất với nồng độ, hàm lượng theo quy định của Bộ trưởng Bộ Y tế",
           "isCorrect": false
         },
         {
@@ -1099,7 +1101,7 @@
       "category": "Mức độ Khó",
       "difficulty": "Khó",
       "sourcePage": 14,
-      "prompt": "Theo luật Dược 2016, tại điều 3 có duy định nội dung: Nhà nước thực hiện dự trữ quốc gia về thuốc và nguyên liệu làm thuốc để sử dụng trong trường hợp nào sau đây?",
+      "prompt": "Theo luật Dược 2016, tại điều 3 có quy định nội dung: Nhà nước thực hiện dự trữ quốc gia về thuốc và nguyên liệu làm thuốc để sử dụng trong trường hợp nào sau đây?",
       "statements": [
         {
           "id": "a",
@@ -1632,7 +1634,7 @@
       "category": "Mức độ Trung bình",
       "difficulty": "Trung bình",
       "sourcePage": 21,
-      "prompt": "Theo thông tư 32/2018/TT-BYT về quy định việc đăng kí lưu hành thuốc, nguyên liệu làm thuốc. Cục Quản lý Dược có văn bản trả lời đối với hồ sơ thẩm định chưa đạt hoặc không đạt và nêu rõ lý do. Trong thời hạn bao nhiêu lâu kể từ ngày nhận đươc biên bản thẩm định?",
+      "prompt": "Theo thông tư 32/2018/TT-BYT về quy định việc đăng kí lưu hành thuốc, nguyên liệu làm thuốc. Cục Quản lý Dược có văn bản trả lời đối với hồ sơ thẩm định chưa đạt hoặc không đạt và nêu rõ lý do. Trong thời hạn bao nhiêu lâu kể từ ngày nhận được biên bản thẩm định?",
       "options": [
         "02 Tháng",
         "03 tháng",
@@ -2861,12 +2863,12 @@
         },
         {
           "id": "b",
-          "text": "Đối với thuốc kê đơn: Trên nhãn bao bì ngoài: phải ghi ký hiệu “Rx” tại góc trên bên phải của tên thuốc và dòng chữ \"Thuốc kê đơn\";",
+          "text": "Đối với thuốc kê đơn: Trên nhãn bao bì ngoài: phải ghi ký hiệu “Rx” tại góc trên bên phải của tên thuốc và dòng chữ \"Thuốc kê đơn\"",
           "isCorrect": false
         },
         {
           "id": "c",
-          "text": "Đối với thuốc kê đơn: Trên nhãn bao bì ngoài: phải ghi ký hiệu “Rx” tại góc trên bên trái của tên thuốc và dòng chữ \"Thuốc kê đơn\";",
+          "text": "Đối với thuốc kê đơn: Trên nhãn bao bì ngoài: phải ghi ký hiệu “Rx” tại góc trên bên trái của tên thuốc và dòng chữ \"Thuốc kê đơn\"",
           "isCorrect": true
         },
         {
@@ -3326,7 +3328,7 @@
         },
         {
           "id": "d",
-          "text": "Bảo dảm an toàn, hiệu quả cho người sử dụng",
+          "text": "Bảo đảm an toàn, hiệu quả cho người sử dụng",
           "isCorrect": true
         },
         {
@@ -5015,12 +5017,13 @@
       "sourcePage": 68,
       "prompt": "Theo thông tư quy định về thuốc và nguyên liệu làm thuốc phải kiểm soát đặc biệt, bao gồm bao nhiêu đối tượng áp dụng?",
       "options": [
-        "3",
-        "2",
         "4",
+        "2",
+        "3",
         "5"
       ],
-      "correct": 0
+      "correct": 0,
+      "examNote": "Đáp án chuẩn là 4 đối tượng áp dụng (khớp bản PDF mới nhất phap-che-duoc_compress.pdf và đúng theo Điều 2 TT 20/2017/TT-BYT gồm 4 khoản). Cảnh báo: bản PDF cũ (BỘ-CÂU-HỎI-PHÁP-CHẾ-DƯỢC-1) từng in đáp án \"3\"."
     },
     {
       "id": 230,

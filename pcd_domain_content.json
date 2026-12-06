@@ -4,7 +4,7 @@
     "name": "Pháp Chế Dược",
     "title": "EduQuiz - Ôn Thi Pháp Chế Dược | BY KIETTRAN-D4A",
     "icon": "⚖️",
-    "questionBankTotal": 345,
+    "questionBankTotal": 392,
     "chapterIds": [
       1,
       3,
@@ -18,7 +18,7 @@
       11,
       12
     ],
-    "note": "Ngân hàng đề gồm 11 chương (Chương 1 và Chương 3 đến Chương 12; không có Chương 2 trong tài liệu gốc), tổng cộng 345 câu hỏi bao quát 12 văn bản quy phạm pháp luật Dược cốt lõi."
+    "note": "Ngân hàng đề gồm 11 chương (Chương 1 và Chương 3 đến Chương 12; không có Chương 2 trong tài liệu gốc), tổng cộng 392 câu hỏi bao quát 12 văn bản quy phạm pháp luật Dược cốt lõi."
   },
   "ranks": [
     {
@@ -96,7 +96,7 @@
           {
             "label": "Dự trữ quốc gia (Đ3), Hành vi bị cấm (Đ6) & Chính sách (Đ7)",
             "value": "Đ6: 16 khoản cấm • Đ7: 11 khoản • 4 lĩnh vực ưu tiên",
-            "note": "Cấm bán lẻ thuốc kê đơn không có đơn, bán cao hơn giá kê khai/niêm yết, kinh doanh thuốc chưa phép lưu hành/thuốc thử LS, lợi dụng kê đơn trục lợi; có 3 trường hợp cấm quảng cáo thuốc."
+            "note": "Cấm bán lẻ thuốc kê đơn không có đơn, bán cao hơn giá kê khai/niêm yết, kinh doanh thuốc chưa phép lưu hành/thuốc thử LS, lợi dụng kê đơn trục lợi; có 3 trường hợp cấm quảng cáo thuốc. Lưu ý cập nhật: Luật 44/2024/QH15 (HL 01/07/2025) sửa Điều 6 thành 19 khoản cấm (bổ sung TMĐT dược) và thay Điều 7 thành 10 khoản; đề trường vẫn bám barem Luật 105/2016/QH13."
           }
         ],
         "keywords": [
@@ -391,7 +391,7 @@
           {
             "label": "Thông tin ban hành & Cấu trúc",
             "value": "BH 10/05/2017 • HL 01/07/2017 • 5 Chương, 22 Điều",
-            "note": "4 nội dung phạm vi, 3 đối tượng áp dụng, chia 7 nhóm thuốc KSĐB (Đ3). Ch2: Đ4 Bảo quản → Đ5 SX/pha chế → Đ6 Cấp phát/sử dụng/hủy → Đ7 Giao nhận/vận chuyển → Đ8 Báo cáo; Ch3: Thuốc phóng xạ (Đ9); Ch4: Hồ sơ sổ sách (Đ12–Đ17)."
+            "note": "4 nội dung phạm vi, 4 đối tượng áp dụng (Điều 2 gồm 4 khoản; lưu ý bản PDF cũ từng ghi nhầm 3), chia 7 nhóm thuốc KSĐB (Đ3). Ch2: Đ4 Bảo quản → Đ5 SX/pha chế → Đ6 Cấp phát/sử dụng/hủy → Đ7 Giao nhận/vận chuyển → Đ8 Báo cáo; Ch3: Thuốc phóng xạ (Đ9); Ch4: Hồ sơ sổ sách (Đ12–Đ17)."
           },
           {
             "label": "Số lượng chất trong 4 Danh mục kèm theo",
@@ -640,7 +640,7 @@
         "Điều 2: 9 khoản thuốc KSĐB (k.17–24, 26); Thuốc giả 4 TH, Dược liệu giả 3 TH. Điều 6: 16 khoản cấm (bán thuốc kê đơn không đơn, bán cao hơn giá kê khai/niêm yết, thuốc thử LS, chưa phép lưu hành; 3 TH cấm quảng cáo). Điều 7: 11 khoản chính sách, 4 lĩnh vực ưu tiên.",
         "NĐ 54/2017/NĐ-CP (HL 01/07/2017, 9 chương, 145 điều): Thặng số bán lẻ tối đa nhà thuốc BV (Đ136): <=1.000đ (15%), >1.000–5.000đ (10%), >5.000–100.000đ (7%), >100.000–1.000.000đ (5%), >1.000.000đ (2%)."
       ],
-      "note": "Bẫy thi hay gặp: Dạng viên đơn vị đóng gói nhỏ nhất là VIÊN (sai nếu chọn vỉ); Bột pha tiêm không phải viên; Thuốc giả có hàm lượng sai hoặc không có dược chất, nhưng 'có ít dược chất' theo câu bẫy đề ghi là SAI nếu tách rời đúng hàm lượng đã đăng ký."
+      "note": "Bẫy thi hay gặp: Dạng viên đơn vị đóng gói nhỏ nhất là VIÊN (sai nếu chọn vỉ); Bột pha tiêm không phải viên; Thuốc giả có hàm lượng sai hoặc không có dược chất, nhưng 'có ít dược chất' theo câu bẫy đề ghi là SAI nếu tách rời đúng hàm lượng đã đăng ký. Lưu ý Luật 44/2024/QH15 (HL 01/07/2025) sửa Đ6 thành 19 khoản và Đ7 thành 10 khoản, nhưng làm đề trường vẫn giữ barem Luật 105/2016/QH13 (Đ6: 16 khoản, Đ7: 11 khoản)."
     },
     {
       "id": "hb-ch3",
@@ -794,7 +794,7 @@
         "trung cấp"
       ],
       "points": [
-        "TT 20/2017/TT-BYT: ban hành 10/05/2017, hiệu lực 01/07/2017, gồm 5 chương và 22 điều; phạm vi gồm 4 nội dung, 3 đối tượng áp dụng; Điều 3 phân loại 7 nhóm thuốc KSĐB.",
+        "TT 20/2017/TT-BYT: ban hành 10/05/2017, hiệu lực 01/07/2017, gồm 5 chương và 22 điều; phạm vi gồm 4 nội dung, 4 đối tượng áp dụng (Đ2 gồm 4 khoản; lưu ý bản PDF cũ từng ghi nhầm 3); Điều 3 phân loại 7 nhóm thuốc KSĐB.",
         "4 Danh mục định lượng bắt buộc thuộc: 43 dược chất gây nghiện • 70 dược chất hướng thần • 8 tiền chất dùng làm thuốc • 60 thuốc/dược chất thuộc danh mục chất bị cấm sử dụng trong một số ngành, lĩnh vực.",
         "Bằng cấp người quản lý: Thuốc gây nghiện tại khoa dược bệnh viện phải tốt nghiệp ĐẠI HỌC ngành dược trở lên; tại các cơ sở khác (K2 Đ2) và thuốc hướng thần/tiền chất phải tốt nghiệp TRUNG CẤP ngành dược trở lên.",
         "Trật tự Chương 2: Bảo quản (Đ4) → Sản xuất, pha chế (Đ5) → Cấp phát, sử dụng, hủy (Đ6) → Giao nhận, vận chuyển (Đ7) → Báo cáo (Đ8). Chương 3: Thuốc phóng xạ (Đ9). Chương 4: Hồ sơ sổ sách (Đ12 SX, Đ13 XNK, Đ14 Bán buôn, Đ15 Bán lẻ, Đ16 DV, Đ17 KBCB/đào tạo)."

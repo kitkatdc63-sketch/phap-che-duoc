@@ -1195,6 +1195,298 @@ def main() -> None:
     html = replace_all_exact(html, ">\n                          🩺\n", ">\n                          ⚖️\n", 1, "Popover stethoscope")
     html = replace_once(html, "<span>🩺</span>\n                    <span className=\"hidden 2xl:inline\">Pháp Chế", "<span>⚖️</span>\n                    <span className=\"hidden 2xl:inline\">Pháp Chế", "Tools button icon")
 
+    # 15. Responsive Header (prevent 640px-1279px iPad/tablet overflow), Dual Timers (prevent 375px mobile overflow), & Hint Banner
+    html = replace_once(
+        html,
+        """                    <span className="hidden sm:inline-flex px-1.5 py-0.5 text-[9px] xl:text-[10px] font-semibold tracking-wide rounded-full bg-blue-500/10 text-[#007AFF] dark:text-[#3898FF] border border-blue-500/20 whitespace-nowrap">
+                      BY KIETTRAN-D4A
+                    </span>""",
+        """                    <span className="hidden md:inline-flex px-1.5 py-0.5 text-[9px] xl:text-[10px] font-semibold tracking-wide rounded-full bg-blue-500/10 text-[#007AFF] dark:text-[#3898FF] border border-blue-500/20 whitespace-nowrap">
+                      BY KIETTRAN-D4A
+                    </span>""",
+        "Header inline badge breakpoint",
+    )
+    html = replace_once(
+        html,
+        """                  <span className="text-[8px] min-[360px]:text-[9px] font-semibold text-[#007AFF] dark:text-[#3898FF] block sm:hidden leading-none mt-0.5">
+                    BY KIETTRAN-D4A
+                  </span>""",
+        """                  <span className="text-[8px] min-[360px]:text-[9px] font-semibold text-[#007AFF] dark:text-[#3898FF] block md:hidden leading-none mt-0.5">
+                    BY KIETTRAN-D4A
+                  </span>""",
+        "Header stacked badge breakpoint",
+    )
+    html = replace_once(
+        html,
+        """              {/* Desktop Mode Switcher */}
+              <div className="hidden sm:flex">
+                {renderModeButtons(false)}
+              </div>""",
+        """              {/* Desktop Mode Switcher */}
+              <div className="hidden xl:flex">
+                {renderModeButtons(false)}
+              </div>""",
+        "Header mode switcher xl breakpoint",
+    )
+    html = replace_once(
+        html,
+        """            {/* Mobile Mode Segmented Bar */}
+            <div className="sm:hidden flex items-center justify-center py-2 px-3 border-t border-black/[0.04] dark:border-white/[0.06] bg-black/[0.02] dark:bg-white/[0.02]">
+              {renderModeButtons(true)}
+            </div>""",
+        """            {/* Mobile & Tablet Mode Segmented Bar */}
+            <div className="xl:hidden flex items-center justify-center py-2 px-3 border-t border-black/[0.04] dark:border-white/[0.06] bg-black/[0.02] dark:bg-white/[0.02]">
+              {renderModeButtons(true)}
+            </div>""",
+        "Header mobile/tablet mode bar xl breakpoint",
+    )
+    html = replace_once(
+        html,
+        """                    <span className="hidden sm:inline max-w-[110px] xl:max-w-[140px] 2xl:max-w-[180px] truncate">
+                      {studentName} <span className="hidden xl:inline text-[10px] opacity-75 font-mono">({studentCode})</span>
+                    </span>""",
+        """                    <span className="hidden md:inline max-w-[110px] xl:max-w-[140px] 2xl:max-w-[180px] truncate">
+                      {studentName} <span className="hidden xl:inline text-[10px] opacity-75 font-mono">({studentCode})</span>
+                    </span>""",
+        "Header student name md breakpoint",
+    )
+    html = replace_once(
+        html,
+        """                  <span className="hidden sm:inline 2xl:hidden">
+                    {syncStatus === 'syncing' ? 'Lưu...' : 'Sync'}
+                  </span>""",
+        """                  <span className="hidden md:inline 2xl:hidden">
+                    {syncStatus === 'syncing' ? 'Lưu...' : 'Sync'}
+                  </span>""",
+        "Header Sync text md breakpoint",
+    )
+    html = replace_once(
+        html,
+        """                    <span className="hidden sm:inline 2xl:hidden">Tiện ích</span>""",
+        """                    <span className="hidden md:inline 2xl:hidden">Tiện ích</span>""",
+        "Header Tools text md breakpoint",
+    )
+    html = replace_once(
+        html,
+        """                      <div
+                        id="session-timer-bar"
+                        className={`px-3 py-2 rounded-2xl border flex items-center gap-2.5 transition-colors ${
+                          sessionTimerRemaining <= 60 && !isSessionTimerPaused
+                            ? 'bg-rose-500/10 border-rose-500/35'
+                            : 'bg-indigo-500/[0.06] dark:bg-indigo-500/[0.12] border-indigo-500/20'
+                        }`}
+                      >
+                        <span className={sessionTimerRemaining <= 60 && !isSessionTimerPaused ? 'animate-pulse text-rose-500 text-sm' : 'text-indigo-500 text-sm'}>⏳</span>
+                        <span className="text-[11px] font-bold uppercase tracking-wide text-indigo-700 dark:text-indigo-300 whitespace-nowrap">Toàn bài</span>
+                        <span className={`font-mono text-xs sm:text-sm font-black whitespace-nowrap min-w-[52px] ${sessionTimerRemaining <= 60 ? 'text-rose-600 dark:text-rose-400' : 'text-slate-800 dark:text-slate-100'}`}>
+                          {formatTime(sessionTimerRemaining)}
+                        </span>
+                        <div className="flex-1 h-1.5 rounded-full bg-black/[0.06] dark:bg-white/[0.1] overflow-hidden min-w-[40px]">
+                          <div
+                            className={`h-full rounded-full transition-all duration-300 ${sessionTimerRemaining <= 60 ? 'bg-rose-500' : 'bg-indigo-500'}`}
+                            style={{ width: `${Math.max(0, Math.min(100, (sessionTimerRemaining / ((timerConfig.sessionMinutes || 15) * 60)) * 100))}%` }}
+                          />
+                        </div>
+                        <button
+                          type="button"
+                          onClick={() => setIsSessionTimerPaused(v => !v)}
+                          title={isSessionTimerPaused ? 'Tiếp tục đồng hồ toàn bài' : 'Tạm dừng đồng hồ toàn bài'}
+                          className="px-2 py-1 rounded-lg bg-black/[0.05] dark:bg-white/[0.08] text-[11px] font-bold"
+                        >
+                          {isSessionTimerPaused ? '▶️' : '⏸️'}
+                        </button>
+                        <button
+                          type="button"
+                          onClick={() => { setSessionTimerRemaining((timerConfig.sessionMinutes || 15) * 60); setIsSessionTimerPaused(false); }}
+                          title="Đặt lại đồng hồ toàn bài"
+                          className="px-2 py-1 rounded-lg bg-black/[0.05] dark:bg-white/[0.08] text-[11px] font-bold"
+                        >
+                          ↺
+                        </button>
+                        <button
+                          type="button"
+                          onClick={() => { setTempTimerConfig(normalizeTimerConfig(timerConfig)); setIsTimerModalOpen(true); }}
+                          title="Cài đặt hẹn giờ"
+                          className="px-2 py-1 rounded-lg bg-black/[0.05] dark:bg-white/[0.08] text-[11px] font-bold"
+                        >
+                          ⚙️
+                        </button>
+                      </div>""",
+        """                      <div
+                        id="session-timer-bar"
+                        className={`px-2.5 sm:px-3 py-2 rounded-2xl border flex flex-wrap sm:flex-nowrap items-center gap-1.5 sm:gap-2.5 transition-colors ${
+                          sessionTimerRemaining <= 60 && !isSessionTimerPaused
+                            ? 'bg-rose-500/10 border-rose-500/35'
+                            : 'bg-indigo-500/[0.06] dark:bg-indigo-500/[0.12] border-indigo-500/20'
+                        }`}
+                      >
+                        <span className={sessionTimerRemaining <= 60 && !isSessionTimerPaused ? 'animate-pulse text-rose-500 text-sm' : 'text-indigo-500 text-sm'}>⏳</span>
+                        <span className="text-[11px] font-bold uppercase tracking-wide text-indigo-700 dark:text-indigo-300 whitespace-nowrap">Toàn bài</span>
+                        <span className={`font-mono text-xs sm:text-sm font-black whitespace-nowrap min-w-[40px] sm:min-w-[52px] ${sessionTimerRemaining <= 60 ? 'text-rose-600 dark:text-rose-400' : 'text-slate-800 dark:text-slate-100'}`}>
+                          {formatTime(sessionTimerRemaining)}
+                        </span>
+                        <div className="flex-1 h-1.5 rounded-full bg-black/[0.06] dark:bg-white/[0.1] overflow-hidden min-w-[16px] sm:min-w-[40px]">
+                          <div
+                            className={`h-full rounded-full transition-all duration-300 ${sessionTimerRemaining <= 60 ? 'bg-rose-500' : 'bg-indigo-500'}`}
+                            style={{ width: `${Math.max(0, Math.min(100, (sessionTimerRemaining / ((timerConfig.sessionMinutes || 15) * 60)) * 100))}%` }}
+                          />
+                        </div>
+                        <button
+                          type="button"
+                          onClick={() => setIsSessionTimerPaused(v => !v)}
+                          title={isSessionTimerPaused ? 'Tiếp tục đồng hồ toàn bài' : 'Tạm dừng đồng hồ toàn bài'}
+                          className="px-1.5 sm:px-2 py-1 rounded-lg bg-black/[0.05] dark:bg-white/[0.08] text-[11px] font-bold flex-shrink-0"
+                        >
+                          {isSessionTimerPaused ? '▶️' : '⏸️'}
+                        </button>
+                        <button
+                          type="button"
+                          onClick={() => { setSessionTimerRemaining((timerConfig.sessionMinutes || 15) * 60); setIsSessionTimerPaused(false); }}
+                          title="Đặt lại đồng hồ toàn bài"
+                          className="px-1.5 sm:px-2 py-1 rounded-lg bg-black/[0.05] dark:bg-white/[0.08] text-[11px] font-bold flex-shrink-0"
+                        >
+                          ↺
+                        </button>
+                        <button
+                          type="button"
+                          onClick={() => { setTempTimerConfig(normalizeTimerConfig(timerConfig)); setIsTimerModalOpen(true); }}
+                          title="Cài đặt hẹn giờ"
+                          className="px-1.5 sm:px-2 py-1 rounded-lg bg-black/[0.05] dark:bg-white/[0.08] text-[11px] font-bold flex-shrink-0"
+                        >
+                          ⚙️
+                        </button>
+                      </div>""",
+        "Responsive session-timer-bar",
+    )
+    html = replace_once(
+        html,
+        """                      <div
+                        id="question-timer-bar"
+                        className={`px-3 py-2 rounded-2xl border flex items-center gap-2.5 transition-colors ${
+                          questionTimedOut || (questionTimerRemaining <= 5 && !isQuestionTimerPaused)
+                            ? 'bg-rose-500/10 border-rose-500/35'
+                            : 'bg-black/[0.03] dark:bg-white/[0.05] border-black/[0.05] dark:border-white/[0.08]'
+                        }`}
+                      >
+                        <span className={questionTimerRemaining <= 5 && !isQuestionTimerPaused ? 'animate-bounce text-rose-500 text-sm' : 'text-amber-500 text-sm'}>⏱️</span>
+                        <span className="text-[11px] font-bold uppercase tracking-wide text-slate-500 dark:text-slate-400 whitespace-nowrap">Câu này</span>
+                        <span className={`font-mono text-xs sm:text-sm font-black whitespace-nowrap min-w-[44px] ${questionTimedOut || questionTimerRemaining <= 5 ? 'text-rose-600 dark:text-rose-400' : 'text-slate-800 dark:text-slate-100'}`}>
+                          {questionTimedOut ? 'Hết giờ' : `${questionTimerRemaining}s`}
+                        </span>
+                        <div className="flex-1 h-1.5 rounded-full bg-black/[0.06] dark:bg-white/[0.1] overflow-hidden min-w-[40px]">
+                          <div
+                            className={`h-full rounded-full transition-all duration-300 ${questionTimedOut || questionTimerRemaining <= 5 ? 'bg-rose-500' : 'bg-amber-500'}`}
+                            style={{ width: `${Math.max(0, Math.min(100, (questionTimerRemaining / (timerConfig.questionSeconds || 30)) * 100))}%` }}
+                          />
+                        </div>
+                        <button
+                          type="button"
+                          onClick={() => { setQuestionTimerRemaining(p => p + 15); setQuestionTimedOut(false); }}
+                          title="Cộng thêm 15 giây cho câu này"
+                          className="px-2 py-1 rounded-lg bg-emerald-500/15 hover:bg-emerald-500/25 text-emerald-700 dark:text-emerald-300 text-[11px] font-bold whitespace-nowrap"
+                        >
+                          +15s
+                        </button>
+                        <button
+                          type="button"
+                          onClick={() => setIsQuestionTimerPaused(v => !v)}
+                          title={isQuestionTimerPaused ? 'Tiếp tục đồng hồ câu' : 'Tạm dừng đồng hồ câu'}
+                          className="px-2 py-1 rounded-lg bg-black/[0.05] dark:bg-white/[0.08] text-[11px] font-bold"
+                        >
+                          {isQuestionTimerPaused ? '▶️' : '⏸️'}
+                        </button>
+                        <button
+                          type="button"
+                          onClick={() => { setQuestionTimerRemaining(timerConfig.questionSeconds || 30); setQuestionTimedOut(false); setIsQuestionTimerPaused(false); }}
+                          title="Chạy lại đồng hồ câu này"
+                          className="px-2 py-1 rounded-lg bg-black/[0.05] dark:bg-white/[0.08] text-[11px] font-bold"
+                        >
+                          ↺
+                        </button>
+                        {!timerConfig.sessionEnabled && (
+                          <button
+                            type="button"
+                            onClick={() => { setTempTimerConfig(normalizeTimerConfig(timerConfig)); setIsTimerModalOpen(true); }}
+                            title="Cài đặt hẹn giờ"
+                            className="px-2 py-1 rounded-lg bg-black/[0.05] dark:bg-white/[0.08] text-[11px] font-bold"
+                          >
+                            ⚙️
+                          </button>
+                        )}
+                      </div>""",
+        """                      <div
+                        id="question-timer-bar"
+                        className={`px-2.5 sm:px-3 py-2 rounded-2xl border flex flex-wrap sm:flex-nowrap items-center gap-1.5 sm:gap-2.5 transition-colors ${
+                          questionTimedOut || (questionTimerRemaining <= 5 && !isQuestionTimerPaused)
+                            ? 'bg-rose-500/10 border-rose-500/35'
+                            : 'bg-black/[0.03] dark:bg-white/[0.05] border-black/[0.05] dark:border-white/[0.08]'
+                        }`}
+                      >
+                        <span className={questionTimerRemaining <= 5 && !isQuestionTimerPaused ? 'animate-bounce text-rose-500 text-sm' : 'text-amber-500 text-sm'}>⏱️</span>
+                        <span className="text-[11px] font-bold uppercase tracking-wide text-slate-500 dark:text-slate-400 whitespace-nowrap">Câu này</span>
+                        <span className={`font-mono text-xs sm:text-sm font-black whitespace-nowrap min-w-[32px] sm:min-w-[44px] ${questionTimedOut || questionTimerRemaining <= 5 ? 'text-rose-600 dark:text-rose-400' : 'text-slate-800 dark:text-slate-100'}`}>
+                          {questionTimedOut ? 'Hết giờ' : `${questionTimerRemaining}s`}
+                        </span>
+                        <div className="flex-1 h-1.5 rounded-full bg-black/[0.06] dark:bg-white/[0.1] overflow-hidden min-w-[16px] sm:min-w-[40px]">
+                          <div
+                            className={`h-full rounded-full transition-all duration-300 ${questionTimedOut || questionTimerRemaining <= 5 ? 'bg-rose-500' : 'bg-amber-500'}`}
+                            style={{ width: `${Math.max(0, Math.min(100, (questionTimerRemaining / (timerConfig.questionSeconds || 30)) * 100))}%` }}
+                          />
+                        </div>
+                        <button
+                          type="button"
+                          onClick={() => { setQuestionTimerRemaining(p => p + 15); setQuestionTimedOut(false); }}
+                          title="Cộng thêm 15 giây cho câu này"
+                          className="px-1.5 sm:px-2 py-1 rounded-lg bg-emerald-500/15 hover:bg-emerald-500/25 text-emerald-700 dark:text-emerald-300 text-[11px] font-bold whitespace-nowrap flex-shrink-0"
+                        >
+                          +15s
+                        </button>
+                        <button
+                          type="button"
+                          onClick={() => setIsQuestionTimerPaused(v => !v)}
+                          title={isQuestionTimerPaused ? 'Tiếp tục đồng hồ câu' : 'Tạm dừng đồng hồ câu'}
+                          className="px-1.5 sm:px-2 py-1 rounded-lg bg-black/[0.05] dark:bg-white/[0.08] text-[11px] font-bold flex-shrink-0"
+                        >
+                          {isQuestionTimerPaused ? '▶️' : '⏸️'}
+                        </button>
+                        <button
+                          type="button"
+                          onClick={() => { setQuestionTimerRemaining(timerConfig.questionSeconds || 30); setQuestionTimedOut(false); setIsQuestionTimerPaused(false); }}
+                          title="Chạy lại đồng hồ câu này"
+                          className="px-1.5 sm:px-2 py-1 rounded-lg bg-black/[0.05] dark:bg-white/[0.08] text-[11px] font-bold flex-shrink-0"
+                        >
+                          ↺
+                        </button>
+                        {!timerConfig.sessionEnabled && (
+                          <button
+                            type="button"
+                            onClick={() => { setTempTimerConfig(normalizeTimerConfig(timerConfig)); setIsTimerModalOpen(true); }}
+                            title="Cài đặt hẹn giờ"
+                            className="px-1.5 sm:px-2 py-1 rounded-lg bg-black/[0.05] dark:bg-white/[0.08] text-[11px] font-bold flex-shrink-0"
+                          >
+                            ⚙️
+                          </button>
+                        )}
+                      </div>""",
+        "Responsive question-timer-bar",
+    )
+    html = replace_once(
+        html,
+        """                      <div className="flex items-center gap-2">
+                        <span>💡</span>
+                        <span className="font-bold">Kiến thức liên quan:</span>
+                        <span className="font-medium text-amber-800 dark:text-amber-300">{matchedHandbookItems[0].title}</span>
+                      </div>""",
+        """                      <div className="flex items-start sm:items-center gap-2 min-w-0 flex-1">
+                        <span className="flex-shrink-0">💡</span>
+                        <div className="min-w-0 leading-snug">
+                          <span className="font-bold whitespace-nowrap mr-1.5">Kiến thức liên quan:</span>
+                          <span className="font-medium text-amber-800 dark:text-amber-300">{matchedHandbookItems[0].title}</span>
+                        </div>
+                      </div>""",
+        "Responsive handbook hint banner label",
+    )
+
     # Safety leak checks before writing
     forbidden_patterns = [
         r"eduquiz_dls_",
